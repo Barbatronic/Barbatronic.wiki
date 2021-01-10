@@ -4,3 +4,5 @@ Dans ce live, on discute des moteurs pour les petits robots de combat (<20kg) de
 
 * [Perceuse Leroy merlin](https://www.leroymerlin.fr/v3/p/produits/perceuse-sans-fil-12-v-1-2-ah-1-batterie-e1500504375)
 * [Outil de dimensionnement moteur](https://www.robotshop.com/community/blog/show/dimensionnement-dun-moteur-dentranement)
+* [Pneus silicone](https://fr.aliexpress.com/item/4001116863252.html?spm=a2g0s.9042311.0.0.5a866c37L1xV6U)
+* [Camera Laser](https://fr.aliexpress.com/item/1005001355851687.html?spm=a2g0s.9042311.0.0.5c696c37M97KWD)
