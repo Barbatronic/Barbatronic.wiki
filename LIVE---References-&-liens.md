@@ -1,3 +1,9 @@
+### LIVE 72 - 17/01/2021
+
+On continue de travailler sur le robot de combat V3 de la makerfight. Câblage des moteurs, modélisation du support d'arme, réflexion sur la forme globale du robot.
+
+* [Outil de dimensionnement moteur](https://www.robotshop.com/community/blog/show/dimensionnement-dun-moteur-dentranement)
+
 ### LIVE 71 - 10/01/2021
 
 Dans ce live, on discute des moteurs pour les petits robots de combat (<20kg) de la makerfight. On fait un démontage pour récupérer des moteurs pas chère et on fait un peu de modélisation.
