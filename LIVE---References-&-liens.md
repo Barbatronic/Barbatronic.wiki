@@ -1,3 +1,11 @@
+### LIVE 73 - 24/01/2021
+
+On prototype une base roulante du robot de combat afin de tester les moteurs et le pilotage.
+
+* [Pneus silicone](https://fr.aliexpress.com/item/4001116863252.html?spm=a2g0s.9042311.0.0.5a866c37L1xV6U)
+* [ESC WP1040](https://fr.aliexpress.com/item/32830742808.html)
+* [Fly Sky FSI6 - Version Black with IA10B](https://fr.aliexpress.com/item/32888627319.html)
+
 ### LIVE 72 - 17/01/2021
 
 On continue de travailler sur le robot de combat V3 de la makerfight. Câblage des moteurs, modélisation du support d'arme, réflexion sur la forme globale du robot.
