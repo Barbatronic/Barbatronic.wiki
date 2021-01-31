@@ -4,7 +4,6 @@ Réalisation d'un support pour plusieurs bobines dans mon caisson d'imprimante 3
 
 * [GreatScott - Voltera](https://www.youtube.com/watch?v=8u4izLA-SCo)
 * [BanTam](https://www.bantamtools.com/pcb-milling-machine)
-* [Raspi pico](https://www.raspberrypi.org/products/raspberry-pi-pico/)
 * [Tuto FreeCAD](https://youtu.be/BXCA3jidTrM)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 
