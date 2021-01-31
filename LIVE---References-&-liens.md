@@ -1,3 +1,11 @@
+### LIVE 74 - 31/01/2021
+
+* [GreatScott - Voltera](https://www.youtube.com/watch?v=8u4izLA-SCo)
+* [BanTam](https://www.bantamtools.com/pcb-milling-machine)
+* [Raspi pico](https://www.raspberrypi.org/products/raspberry-pi-pico/)
+* [Tuto FreeCAD](https://youtu.be/BXCA3jidTrM)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
 ### LIVE 73 - 24/01/2021
 
 On prototype une base roulante du robot de combat afin de tester les moteurs et le pilotage.
