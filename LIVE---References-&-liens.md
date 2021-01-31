@@ -1,5 +1,7 @@
 ### LIVE 74 - 31/01/2021
 
+Réalisation d'un support pour plusieurs bobines dans mon caisson d'imprimante 3D. 
+
 * [GreatScott - Voltera](https://www.youtube.com/watch?v=8u4izLA-SCo)
 * [BanTam](https://www.bantamtools.com/pcb-milling-machine)
 * [Raspi pico](https://www.raspberrypi.org/products/raspberry-pi-pico/)
