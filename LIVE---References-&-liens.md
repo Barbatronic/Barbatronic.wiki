@@ -1,3 +1,15 @@
+### LIVE 75 - 07/02/2021
+
+Ce soir on test une vielle turbine RC et on commence à réfléchir à un petit hovercraft RC :) 
+
+* [Musique - StreamBeats - Harris Heller](https://www.streambeats.com/)
+* [ZTW Beatles 40A Bec ESC (2S-4S)](https://amzn.to/3aOlbjc)
+* [Turbine ChangeSun 11 Blades 50mm](https://www.turbines-rc.com/en/changesun-xrp-rc-blog/1595-changesun-11-blades-50mm-edf-4200kv-4s-motor-v3.html)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Youtube - Tom Stanton](https://www.youtube.com/watch?v=ii2b9yyLduE)
+* [Youtube - Ivan Miranda](https://www.youtube.com/playlist?list=PLiqrEMrfoE8qoBaccxzoSkaqN1GYtSzqp)
+* [ C S. Cockerell](http://www.design-technology.info/inventors/page11.htm)
+
 ### LIVE 74 - 31/01/2021
 
 Réalisation d'un support pour plusieurs bobines dans mon caisson d'imprimante 3D. 
