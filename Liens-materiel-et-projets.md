@@ -32,7 +32,11 @@
 * [Mini moteur pour robot](https://fr.aliexpress.com/item/33022320164.html): Différentes tension et rapports de réduction disponibles
 * [Micro ESC RC pour moteur DC](https://s.click.aliexpress.com/e/_AeebJq): Idéal pour des petits robots de combat
 * [Connecteur rotatif](https://s.click.aliexpress.com/e/_991Vwk): Large choix de taille et de nombre de connections
-
+* [Rampe d'éclairage LED 12V](https://s.click.aliexpress.com/e/_AbvjjW): Utile pour éclairer des machines ou des box.
+* [Débimètre et thermomètre pour circuit d'eau](https://s.click.aliexpress.com/e/_AleGF6)
+* [Ampèremètre 30mA pour laser K40](https://s.click.aliexpress.com/e/_Atv1gs)
+* [Rail linéaire type MGN9](https://fr.aliexpress.com/item/32773296501.html): plusieurs tailles disponibles
+* [Double ESC pour moteur DC](https://s.click.aliexpress.com/e/_ABrtnq): Idéal pour les micros robots RC avec deux roues motrices
 
 
 
