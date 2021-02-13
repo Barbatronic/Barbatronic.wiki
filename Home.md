@@ -6,14 +6,9 @@ Les projets sont triés par type plutôt que par numéro de live ou de vidéos c
 
 Tous les projets de la chaine ne sont pas (encore) sur ce repo. Je suis en train de rapatrier les projets depuis Fusion360 et Eagle, mais cela peut prendre un peu de temps. Si il vous manque un projet, n'hésitez pas à me contacter.
 
-## Logiciels utilisés :
+## Notes
 
-* [FreeCAD 0.19 de Real thunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
-* [Inkscape 1.x](https://inkscape.org)
-* [K40 Whisperer](https://www.scorchworks.com/K40whisperer/k40whisperer.html)
-* [Eagle](https://www.autodesk.fr/products/eagle)
-* [KiCAD](https://kicad.org/)
-* [Cura](https://ultimaker.com/fr/software/ultimaker-cura)
+Pour plus de facilité, vous trouverez des accès rapides aux contenus du wiki dans la barre de menu de droite.
 
 ## Socials :
 
