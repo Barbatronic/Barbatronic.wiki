@@ -1,6 +1,8 @@
-## Outils et materiel d'atelier
+**A lire avant : **sur cette page, je répertorie au fur et à mesure le materiel que j'utilise pour bricoler et pour mes vidéos. Si vous voyez du materiel non répertorié ici pendant un live, n'hésitez pas à me le faire savoir pour que je le rajoute. Certains outils sont parfois assez anciens. Par soucis de transparence, j'essaye toujours de mettre un lien vers le produit exact, car je ne me verrais pas proposer de liens vers du materiel différent ou plus récent que je n'aurais pas testé avant. 
 
-### Electronique
+# Outils et materiel d'atelier
+
+## Electronique
 
 * [Pince de sertissage pour cosses](https://amzn.to/2N0ZODf)
 * [Pince à dénuder automatique Jokari](https://amzn.to/3u2Rpjx)
@@ -10,7 +12,7 @@
 * [Tapis de soudure](https://amzn.to/3b3FxoE)
 * [Lot de Brucelles antistatiques](https://amzn.to/3tRmvdE)
 
-### Mesure
+## Mesure
 
 * [Pied à coulisse numérique](https://amzn.to/3phBBWf)
 * [Equerre à coulisse](https://amzn.to/3rTqMv9)
@@ -18,7 +20,7 @@
 * [Mini balance de labo](https://amzn.to/2N5Hwk6): cette balance très précise possède également un mode de comptage de pièces. 
 * [Balance électronique](https://amzn.to/379LL5b): Cette balance a l'avantage d'être alimentable en USB. Idéal pour économiser des piles.
 
-### Mécanique
+## Mécanique
 
 * [Serre-Joint 300mm](https://amzn.to/3jJmDXY)
 * [set de limes](https://amzn.to/379CPgf)
@@ -26,7 +28,7 @@
 * [Ebavureur](https://amzn.to/3tWWtG3)
 * [Kit de tournevis de précision](https://amzn.to/3da8Bxe)
 
-### Produits et consommables
+## Produits et consommables
 
 * [Alcool ISO](https://amzn.to/3aZM7MM)
 * [Huile de vaseline](https://amzn.to/3rPjiJU)
@@ -35,7 +37,18 @@
 * [Attache cables scratch](https://amzn.to/3aeAZwi)
 * [Boite de vis à plastiques](https://amzn.to/3rPjQ2d)
 
-## Materiel live et vidéo: 
+# MACHINES
+
+* [Station soudure weller wsd81](https://www.distrelec.de/en/soldering-station-weller-wsd-81-ch/p/18250074)
+* [BQ Hephestos 2 Imprimante 3D]
+* [Ultimaker original - V1](https://www.makershop.fr/imprimantes-3d/604-original-kit-ultimaker.html)
+* [Découpe laser K40](https://letmeknow.fr/shop/fr/fablab/1469-decoupeuse-laser-co2-40w-0723044254931.html)
+* [Stickvise support PCB](https://www.stickvise.com/)
+
+
+
+
+# Materiel live et vidéo: 
 
 * [Tapis de souris XXL](https://amzn.to/2N1I0rE)
 * [Ecran Benq GL480](https://amzn.to/37bu858): Trois écrans 24"
