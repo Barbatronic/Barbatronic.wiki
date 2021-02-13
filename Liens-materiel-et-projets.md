@@ -44,6 +44,28 @@
 * [Tube silicone pour circuit d'air](https://fr.aliexpress.com/item/32785968811.html)
 * [Ventouses diverses pour manipulation d'objets](https://s.click.aliexpress.com/e/_9J1GZA)
 
+* [Tactile switch CMS 6x6x8](https://amzn.to/3ah7Lgh)
+* [Pied à coulisse numérique](https://amzn.to/3phBBWf)
+* [Point Wifi Ubiquiti Networks UAP-AC-LITE](https://amzn.to/3d9dM0D)
+* [Pince à dénuder automatique Jokari](https://amzn.to/3u2Rpjx)
+* [Alim de laboratoire 0-30V | 0-5A](https://amzn.to/3rKbCby)
+* [Serre-Joint 300mm](https://amzn.to/3jJmDXY)
+* [Equerre à coulisse](https://amzn.to/3rTqMv9)
+* [Microscope USB](https://amzn.to/3jSA3Ba)
+* [Support de microsoft USB](https://amzn.to/2OviqeV)
+* [Panneaux led pour camera](https://amzn.to/3qupSoA)
+* [Ventilateur 120mm](https://amzn.to/3b5Z2g6)
+* [Télécommande pour boitier photo](https://amzn.to/3agcMG0)
+* [Set de boutons tactiles CMS](https://amzn.to/3tOMEKd)
+* [Pince de sertissage pour cosses](https://amzn.to/2N0ZODf)
+* [set de limes](https://amzn.to/379CPgf)
+* [Alcool ISO](https://amzn.to/3aZM7MM)
+* [Peinture noir mat](https://amzn.to/3b5rqPF): Peinture utilisée pour les PCB à la laser
+* [Rapporteur portatif](https://amzn.to/3b1YSXd)
+* [Pompe à eau 12V puissante](https://amzn.to/3aZVSdP): utilisé pour le refroidissement de la laser
+* [Pince de sertissage pour petits connecteurs](https://amzn.to/3rUGqqp): Super qualité et très bon sertissage même pour les tout petit connecteurs
+ 
+
 
 
 
