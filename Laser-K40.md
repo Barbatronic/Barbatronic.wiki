@@ -2,15 +2,7 @@
 
 Section concernant les améliorations de ma découpeuse laser K40. Les fichiers créés lors des lives anterieurs à Octobre sont réalisés sous Fusion360. Pour la suite, j'utilise FreeCAD.
 
-En cours de documentation ...
-
-## Logiciels utilisés :
-
-- FreeCAD 0.19 de Real thunder : https://github.com/realthunder/FreeCAD_assembly3/releases/tag/0.11
-- Inkscape 1.0.1 : https://inkscape.org/release/inkscape-1.0.1/
-- K40 Whisperer : https://www.scorchworks.com/K40whisperer/k40whisperer.html
-- Eagle : https://www.autodesk.fr/products/eagle
-- Cura : https://ultimaker.com/fr/software/ultimaker-cura
+**En cours de documentation ...**
 
 ## Liens interessants sur la K40
 
