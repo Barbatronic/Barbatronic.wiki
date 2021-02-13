@@ -64,8 +64,32 @@
 * [Rapporteur portatif](https://amzn.to/3b1YSXd)
 * [Pompe à eau 12V puissante](https://amzn.to/3aZVSdP): utilisé pour le refroidissement de la laser
 * [Pince de sertissage pour petits connecteurs](https://amzn.to/3rUGqqp): Super qualité et très bon sertissage même pour les tout petit connecteurs
- 
-
+* [Mini balance de labo](https://amzn.to/2N5Hwk6): cette balance très précise possède également un mode de comptage de pièces. 
+* [Balance électronique](https://amzn.to/379LL5b): Cette balance a l'avantage d'être alimentable en USB. Idéal pour économiser des piles.
+* [Masse filtrante à charbon](https://amzn.to/2ZdUjUo): Utile pour l'aspirateur à vapeurs d'étains
+* [Ventilateur 120mm](https://amzn.to/3d8P0gZ): Utilisé dans le projet d'aspirateur à vapeurs étains
+* [Flux en seringue](https://amzn.to/3u5gUka)
+* [Hub USB D-link](https://amzn.to/3tO8yNw)
+* [Rallonge USB 3m](https://amzn.to/3pfQHLZ)
+* [Adaptateur DP -> HDMI](https://amzn.to/3b3E2qw)
+* [Rallonge HDMI](https://amzn.to/3dagB1q)
+* [Boite de gaines thermoretractables](https://amzn.to/2Noq6iJ)
+* [Attache cables scratch](https://amzn.to/3aeAZwi)
+* [Multi-prise avec disjoncteur](https://amzn.to/37dDywW)
+* [Boite de vis à plastiques](https://amzn.to/3rPjQ2d)
+* [Elgato Cam Link 4K](https://amzn.to/3d9iBHh)
+* [Adaptateur secteur pour boitier Canon](https://amzn.to/37baYfx)
+* [Souris SteeSeries Rival 110](https://amzn.to/3b66mZr)
+* [Drag Chain 7x7mm](https://amzn.to/3tUPsFx)
+* [Lames de remplacement pour ébavureur](https://amzn.to/2ODkq57)
+* [Ebavureur](https://amzn.to/3tWWtG3)
+* [Huile de vaseline](https://amzn.to/3rPjiJU)
+* [Tapis de soudure](https://amzn.to/3b3FxoE)
+* [Lot de Brucelles antistatiques](https://amzn.to/3tRmvdE)
+* [Tapis de souris XXL](https://amzn.to/2N1I0rE)
+* [Kit de tournevis de précision](https://amzn.to/3da8Bxe)
+* [Recepteur 10 voies poru RC FS-i6-S](https://amzn.to/3b0Pza7)
+* [Porte fusible et boite à fusibles](https://amzn.to/2OAvnnS)
 
 
 
