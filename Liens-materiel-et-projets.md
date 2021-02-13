@@ -16,7 +16,22 @@
 * [Thermostat numérique sur panneau](https://s.click.aliexpress.com/e/_A2dxBO)
 * [Vis moletée](https://fr.aliexpress.com/item/4000838593040.html)
 * [Inserts - tailles divers](https://s.click.aliexpress.com/e/_AkaGdQ): Le meilleur des produits ! Pour toutes vos fixations ! Testé et Barbapprouvé ! 
-
+* [Mini switch type rocker](https://s.click.aliexpress.com/e/_AN7yBK): Petits rockers switch à insérer sur des panneaux. Trés qualitatif et taille idéal pour des robots ou réalisations de tailles moyennes.
+* [WS2812B CMS](https://s.click.aliexpress.com/e/_AKZkEo): Led adressable CMS. Variantes en blanc et en noir.
+* [Micro servo MG90S](https://s.click.aliexpress.com/e/_AA5g1A): Petit servomoteur avec pignons métalliques. 
+* [Connecteurs XT30 - XT60 standards](https://s.click.aliexpress.com/e/_9gCouG)
+* [Dispenser pour alcool iso](https://s.click.aliexpress.com/e/_ALNBJA): Pour stocker l'alcool iso et facilement imbiber des cotons.
+* [Variateur PWM pour moteur DC](https://s.click.aliexpress.com/e/_AsDwgc)
+* [Voltmètre et ampèremètre de tableau](https://s.click.aliexpress.com/e/_ADZmEY)
+* [Interrupteur à bascule à visser sur carter](https://fr.aliexpress.com/item/32833028230.html)
+* [Relais temporisé pour panneau](https://s.click.aliexpress.com/e/_AoGqR6)
+* [PCB vierge FR1 pour la gravure](https://s.click.aliexpress.com/e/_98riGM)
+* [Pointeur laser point, ligne ou croix](https://fr.aliexpress.com/item/32970959152.html)
+* [Plateau en nid d'abeille pour laser K40](https://s.click.aliexpress.com/e/_AOSB92)
+* [Refroidisseur passif à eau](https://fr.aliexpress.com/item/33058497883.html)
+* [Mini moteur pour robot](https://fr.aliexpress.com/item/33022320164.html): Différentes tension et rapports de réduction disponibles
+* [Micro ESC RC pour moteur DC](https://s.click.aliexpress.com/e/_AeebJq): Idéal pour des petits robots de combat
+* [Connecteur rotatif](https://s.click.aliexpress.com/e/_991Vwk): Large choix de taille et de nombre de connections
 
 
 
