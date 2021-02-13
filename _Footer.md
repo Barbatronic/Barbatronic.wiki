@@ -1,1 +1,1 @@
-(Youtube)[https://www.youtube.com/barbatroniclive] | (Twitch)[https://www.twitch.tv/barbatroniclive] | (Twitter)[https://twitter.com/barbatronic]
+[Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
