@@ -37,7 +37,12 @@
 * [Ampèremètre 30mA pour laser K40](https://s.click.aliexpress.com/e/_Atv1gs)
 * [Rail linéaire type MGN9](https://fr.aliexpress.com/item/32773296501.html): plusieurs tailles disponibles
 * [Double ESC pour moteur DC](https://s.click.aliexpress.com/e/_ABrtnq): Idéal pour les micros robots RC avec deux roues motrices
-
+* [Double ESC pour moteur DC avec mixeur](https://fr.aliexpress.com/item/33008316502.html): Double ESC avec mixeur intégré pour un îlotage facilité
+* [Mini pompe à vide](https://www.aliexpress.com/item/33006096807.html): utilisé dans les robots en complement avec des ventouses.
+* [Commutateur de led RC](https://s.click.aliexpress.com/e/_9vbr3I)
+* [Cable type servo 3 signaux](https://s.click.aliexpress.com/e/_9zPPPO): Le cable idéal pour la robotique. Solide et torsadé. 
+* [Tube silicone pour circuit d'air](https://fr.aliexpress.com/item/32785968811.html)
+* [Ventouses diverses pour manipulation d'objets](https://s.click.aliexpress.com/e/_9J1GZA)
 
 
 
