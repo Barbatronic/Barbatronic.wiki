@@ -10,7 +10,7 @@ Tous les projets de la chaine ne sont pas (encore) sur ce repo. Je suis en train
 
 Pour plus de facilité, vous trouverez des accès rapides aux contenus du wiki dans la barre de menu de droite.
 
-## Socials :
+## Socials
 
 Youtube   : https://www.youtube.com/barbatroniclive
 
