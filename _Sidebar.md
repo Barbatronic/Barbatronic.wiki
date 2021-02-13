@@ -11,3 +11,9 @@
 
 **Les logiciels:**
 
+* [FreeCAD 0.19 de Real thunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Inkscape 1.x](https://inkscape.org)
+* [K40 Whisperer](https://www.scorchworks.com/K40whisperer/k40whisperer.html)
+* [Eagle](https://www.autodesk.fr/products/eagle)
+* [KiCAD](https://kicad.org/)
+* [Cura](https://ultimaker.com/fr/software/ultimaker-cura)
