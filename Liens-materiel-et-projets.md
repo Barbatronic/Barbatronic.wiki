@@ -9,7 +9,7 @@
 * [Cherry switch pour clavier custom](https://s.click.aliexpress.com/e/_AC3mbK)
 * [Leds adressables traversantes](https://fr.aliexpress.com/item/32713415710.html)
 * [Tachymètre](https://s.click.aliexpress.com/e/_Ag6u7m)
-* [Camera OV5648 1080P grand angle](https://s.click.aliexpress.com/e/_9JgqOM)
+
 * [Kit de scie sur table](https://s.click.aliexpress.com/e/_9IkFqG)
 * [XT30 coudé 90](https://s.click.aliexpress.com/e/_Arpg2o)
 * [Micro pompe à vide](https://s.click.aliexpress.com/e/_AV3Xdw)
@@ -20,7 +20,7 @@
 * [WS2812B CMS](https://s.click.aliexpress.com/e/_AKZkEo): Led adressable CMS. Variantes en blanc et en noir.
 * [Micro servo MG90S](https://s.click.aliexpress.com/e/_AA5g1A): Petit servomoteur avec pignons métalliques. 
 * [Connecteurs XT30 - XT60 standards](https://s.click.aliexpress.com/e/_9gCouG)
-* [Dispenser pour alcool iso](https://s.click.aliexpress.com/e/_ALNBJA): Pour stocker l'alcool iso et facilement imbiber des cotons.
+
 * [Variateur PWM pour moteur DC](https://s.click.aliexpress.com/e/_AsDwgc)
 * [Voltmètre et ampèremètre de tableau](https://s.click.aliexpress.com/e/_ADZmEY)
 * [Interrupteur à bascule à visser sur carter](https://fr.aliexpress.com/item/32833028230.html)
@@ -45,49 +45,24 @@
 * [Ventouses diverses pour manipulation d'objets](https://s.click.aliexpress.com/e/_9J1GZA)
 
 * [Tactile switch CMS 6x6x8](https://amzn.to/3ah7Lgh)
-* [Pied à coulisse numérique](https://amzn.to/3phBBWf)
-* [Point Wifi Ubiquiti Networks UAP-AC-LITE](https://amzn.to/3d9dM0D)
-* [Pince à dénuder automatique Jokari](https://amzn.to/3u2Rpjx)
-* [Alim de laboratoire 0-30V | 0-5A](https://amzn.to/3rKbCby)
-* [Serre-Joint 300mm](https://amzn.to/3jJmDXY)
-* [Equerre à coulisse](https://amzn.to/3rTqMv9)
-* [Microscope USB](https://amzn.to/3jSA3Ba)
-* [Support de microsoft USB](https://amzn.to/2OviqeV)
-* [Panneaux led pour camera](https://amzn.to/3qupSoA)
+
+
 * [Ventilateur 120mm](https://amzn.to/3b5Z2g6)
-* [Télécommande pour boitier photo](https://amzn.to/3agcMG0)
+
 * [Set de boutons tactiles CMS](https://amzn.to/3tOMEKd)
-* [Pince de sertissage pour cosses](https://amzn.to/2N0ZODf)
-* [set de limes](https://amzn.to/379CPgf)
-* [Alcool ISO](https://amzn.to/3aZM7MM)
+
 * [Peinture noir mat](https://amzn.to/3b5rqPF): Peinture utilisée pour les PCB à la laser
-* [Rapporteur portatif](https://amzn.to/3b1YSXd)
+
 * [Pompe à eau 12V puissante](https://amzn.to/3aZVSdP): utilisé pour le refroidissement de la laser
-* [Pince de sertissage pour petits connecteurs](https://amzn.to/3rUGqqp): Super qualité et très bon sertissage même pour les tout petit connecteurs
-* [Mini balance de labo](https://amzn.to/2N5Hwk6): cette balance très précise possède également un mode de comptage de pièces. 
-* [Balance électronique](https://amzn.to/379LL5b): Cette balance a l'avantage d'être alimentable en USB. Idéal pour économiser des piles.
+
 * [Masse filtrante à charbon](https://amzn.to/2ZdUjUo): Utile pour l'aspirateur à vapeurs d'étains
 * [Ventilateur 120mm](https://amzn.to/3d8P0gZ): Utilisé dans le projet d'aspirateur à vapeurs étains
-* [Flux en seringue](https://amzn.to/3u5gUka)
-* [Hub USB D-link](https://amzn.to/3tO8yNw)
-* [Rallonge USB 3m](https://amzn.to/3pfQHLZ)
-* [Adaptateur DP -> HDMI](https://amzn.to/3b3E2qw)
-* [Rallonge HDMI](https://amzn.to/3dagB1q)
-* [Boite de gaines thermoretractables](https://amzn.to/2Noq6iJ)
-* [Attache cables scratch](https://amzn.to/3aeAZwi)
-* [Multi-prise avec disjoncteur](https://amzn.to/37dDywW)
-* [Boite de vis à plastiques](https://amzn.to/3rPjQ2d)
-* [Elgato Cam Link 4K](https://amzn.to/3d9iBHh)
-* [Adaptateur secteur pour boitier Canon](https://amzn.to/37baYfx)
-* [Souris SteeSeries Rival 110](https://amzn.to/3b66mZr)
+
+
+
+
 * [Drag Chain 7x7mm](https://amzn.to/3tUPsFx)
-* [Lames de remplacement pour ébavureur](https://amzn.to/2ODkq57)
-* [Ebavureur](https://amzn.to/3tWWtG3)
-* [Huile de vaseline](https://amzn.to/3rPjiJU)
-* [Tapis de soudure](https://amzn.to/3b3FxoE)
-* [Lot de Brucelles antistatiques](https://amzn.to/3tRmvdE)
-* [Tapis de souris XXL](https://amzn.to/2N1I0rE)
-* [Kit de tournevis de précision](https://amzn.to/3da8Bxe)
+
 * [Recepteur 10 voies poru RC FS-i6-S](https://amzn.to/3b0Pza7)
 * [Porte fusible et boite à fusibles](https://amzn.to/2OAvnnS)
 
