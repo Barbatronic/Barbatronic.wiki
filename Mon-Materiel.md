@@ -1,4 +1,4 @@
-**A lire avant : **sur cette page, je répertorie au fur et à mesure le materiel que j'utilise pour bricoler et pour mes vidéos. Si vous voyez du materiel non répertorié ici pendant un live, n'hésitez pas à me le faire savoir pour que je le rajoute. Certains outils sont parfois assez anciens. Par soucis de transparence, j'essaye toujours de mettre un lien vers le produit exact, car je ne me verrais pas proposer de liens vers du materiel différent ou plus récent que je n'aurais pas testé avant. 
+**A lire avant :** sur cette page, je répertorie au fur et à mesure le materiel que j'utilise pour bricoler et pour mes vidéos. Si vous voyez du materiel non répertorié ici pendant un live, n'hésitez pas à me le faire savoir pour que je le rajoute. Certains outils sont parfois assez anciens. Par soucis de transparence, j'essaye toujours de mettre un lien vers le produit exact, car je ne me verrais pas proposer de liens vers du materiel différent ou plus récent que je n'aurais pas testé avant. 
 
 # Outils et materiel d'atelier
 
