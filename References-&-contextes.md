@@ -12,6 +12,7 @@ Dans ce live, on continue le travail commencé la semaine précédente sur l'Hov
 
 On ne s'occupera pas de l'intégration dans la version finale, mais on regardera plutôt à la réalisation d'un proto sur banc de test.
 
+* [Iris Diaphragme](https://fablabo.net/wiki/Iris_Diaphragme)
 * [Live precedent](https://youtu.be/RN9vLYRfyBo)
 * [ZTW Beatles 40A Bec ESC (2S-4S)](https://amzn.to/3aOlbjc)
 * [Turbine ChangeSun 11 Blades 50mm](https://www.turbines-rc.com/en/changesun-xrp-rc-blog/1595-changesun-11-blades-50mm-edf-4200kv-4s-motor-v3.html)
