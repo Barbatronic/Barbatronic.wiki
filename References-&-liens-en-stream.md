@@ -2,6 +2,8 @@
 
 Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
 
+[Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
+
 ***
 
 ### LIVE 76 - 14/02/2021
