@@ -1,6 +1,6 @@
-# Références des lives
+# Références et contextes des lives
 
-Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
+Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref` ou `!contexte`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 
