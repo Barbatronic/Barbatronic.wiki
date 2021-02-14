@@ -1,3 +1,21 @@
+# Références des lives
+
+Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
+
+***
+
+### LIVE 76 - 14/02/2021
+
+Dans ce live, on continue le travail commencé la semaine précédente sur l'Hovercraft RC et sa turbine. Le but étant de réaliser un guidage du flux d'air pour le diriger à la fois en poussée mais également vers le dessous de l'hovercraft. Le ratio entre les deux sera géré par un servomoteur.
+
+On ne s'occupera pas de l'intégration dans la version finale, mais on regardera plutôt à la réalisation d'un proto sur banc de test.
+
+* [Live precedent](https://youtu.be/RN9vLYRfyBo)
+* [ZTW Beatles 40A Bec ESC (2S-4S)](https://amzn.to/3aOlbjc)
+* [Turbine ChangeSun 11 Blades 50mm](https://www.turbines-rc.com/en/changesun-xrp-rc-blog/1595-changesun-11-blades-50mm-edf-4200kv-4s-motor-v3.html)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+
 ### LIVE 75 - 07/02/2021
 
 Ce soir on test une vielle turbine RC et on commence à réfléchir à un petit hovercraft RC :) 
