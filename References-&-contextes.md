@@ -6,6 +6,17 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ***
 
+### LIVE 77 - 19/02/2021
+
+Ce soir, on va assembler un prototype pour l'hovercraft RC afin de tester le pilotage des volets et de la turbine avec la nouvelle radiocommande.
+Le live fait suite à la dernière vidéo tuto FreeCAD sortie sur la chaine le même jour.
+
+* [Nouvelle vidéo FreeCAD - Tuto](https://youtu.be/5drucFyzOJM)
+* [Chargeur Q200 QUATTRO AC/DC 2X100W + 2X50W](https://www.miniplanes.fr/q200-quattro-ac/dc-2x100w-2x50w-bluetooth)
+* [Radio Turnigy T6A-V2 AFHDS Mode 2 6ch](https://hobbyking.com/fr_fr/turnigy-t6a-v2-afhds-mode-2-2-4ghz-6ch-transmitter-w-receiver.html)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+
 ### LIVE 76 - 14/02/2021
 
 Dans ce live, on continue le travail commencé la semaine précédente sur l'Hovercraft RC et sa turbine. Le but étant de réaliser un guidage du flux d'air pour le diriger à la fois en poussée mais également vers le dessous de l'hovercraft. Le ratio entre les deux sera géré par un servomoteur.
