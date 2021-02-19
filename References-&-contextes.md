@@ -17,7 +17,7 @@ Le live fait suite à la dernière vidéo tuto FreeCAD sortie sur la chaine le m
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
 
-### LIVE 76 - 14/02/2021 [VOD](https://youtu.be/Zdl46aHy3y8)
+### LIVE 76 - 14/02/2021 - [VOD](https://youtu.be/Zdl46aHy3y8)
 
 Dans ce live, on continue le travail commencé la semaine précédente sur l'Hovercraft RC et sa turbine. Le but étant de réaliser un guidage du flux d'air pour le diriger à la fois en poussée mais également vers le dessous de l'hovercraft. Le ratio entre les deux sera géré par un servomoteur.
 
