@@ -8,6 +8,7 @@ Section concernant les améliorations de ma découpeuse laser K40. Les fichiers 
 
 - Blog de Iooner : https://iooner.io/k40-laser/
 - K40.se : https://k40.se/
+- Les modifications de la K40 par fguiet : https://github.com/fguiet/k40-laser
 
 ## Liste des vidéos par thématique
 
