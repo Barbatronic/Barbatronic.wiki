@@ -11,6 +11,13 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 Dans le live de ce soir, on conçoit un fichier de boite paramétrique découpable au laser sous FreeCAD. Le but sera de pouvoir générer facilement et rapidement des modèles de boites, notamment pour la réalisation d'une table d'aspiration de thermoformage; Table que l'on utilisera pour le projet d'hovercraft mais pas que ;) 
 Je mets aussi le lien vers la vidéo récente de Melkano (même si on ferra différemment avec la découpeuse laser ;) )
 
+**Liens du recap :**
+* [Cyrus North - Je ne suis pas ton ami](https://youtu.be/EQaAyHhGc7Y)
+* [Mr Bidouille - La puissance réactive](https://youtu.be/lkmymBD3lww)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+
+**Liens du live :**
 * [Table de thermoformage Melkano](https://youtu.be/rydyMvtxsMI)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
