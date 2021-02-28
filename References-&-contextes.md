@@ -9,7 +9,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ### LIVE 78 - 28/02/2021 
 
 Dans le live de ce soir, on conçoit un fichier de boite paramétrique découpable au laser sous FreeCAD. Le but sera de pouvoir générer facilement et rapidement des modèles de boites, notamment pour la réalisation d'une table d'aspiration de thermoformage; Table que l'on utilisera pour le projet d'hovercraft mais pas que ;) 
-Je mets aussi la le lien vers la vidéo de Melkano (même si on ferra différemment avec la découpeuse laser ;) )
+Je mets aussi le lien vers la vidéo récente de Melkano (même si on ferra différemment avec la découpeuse laser ;) )
 
 * [Table de thermoformage Melkano](https://youtu.be/rydyMvtxsMI)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
