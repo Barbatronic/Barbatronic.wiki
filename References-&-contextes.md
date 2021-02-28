@@ -6,7 +6,14 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ***
 
-### LIVE 77 - 19/02/2021
+### LIVE 78 - 28/02/2021 
+
+Dans le live de ce soir, on conçoit un fichier de boite paramétrique découpable au laser sous FreeCAD. Le but sera de pouvoir générer facilement et rapidement des modèles de boites, notamment pour la réalisation d'une table d'aspiration de thermoformage; Table que l'on utilisera pour le projet d'hovercraft mais pas que ;)
+
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+
+### LIVE 77 - 19/02/2021 - [VOD](https://youtu.be/awA4X54Arf0)
 
 Ce soir, on va assembler un prototype pour l'hovercraft RC afin de tester le pilotage des volets et de la turbine avec la nouvelle radiocommande.
 Le live fait suite à la dernière vidéo tuto FreeCAD sortie sur la chaine le même jour.
