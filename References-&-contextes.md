@@ -22,6 +22,8 @@ Je mets aussi le lien vers la vidéo récente de Melkano (même si on ferra diff
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
 
+***
+
 ### LIVE 77 - 19/02/2021 - [VOD](https://youtu.be/awA4X54Arf0)
 
 Ce soir, on va assembler un prototype pour l'hovercraft RC afin de tester le pilotage des volets et de la turbine avec la nouvelle radiocommande.
@@ -32,6 +34,8 @@ Le live fait suite à la dernière vidéo tuto FreeCAD sortie sur la chaine le m
 * [Radio Turnigy T6A-V2 AFHDS Mode 2 6ch](https://hobbyking.com/fr_fr/turnigy-t6a-v2-afhds-mode-2-2-4ghz-6ch-transmitter-w-receiver.html)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+
+***
 
 ### LIVE 76 - 14/02/2021 - [VOD](https://youtu.be/Zdl46aHy3y8)
 
@@ -46,6 +50,8 @@ On ne s'occupera pas de l'intégration dans la version finale, mais on regardera
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
 
+***
+
 ### LIVE 75 - 07/02/2021 - [VOD](https://youtu.be/RN9vLYRfyBo)
 
 Ce soir on test une vielle turbine RC et on commence à réfléchir à un petit hovercraft RC :) 
@@ -58,6 +64,8 @@ Ce soir on test une vielle turbine RC et on commence à réfléchir à un petit 
 * [Youtube - Ivan Miranda](https://www.youtube.com/playlist?list=PLiqrEMrfoE8qoBaccxzoSkaqN1GYtSzqp)
 * [ C S. Cockerell](http://www.design-technology.info/inventors/page11.htm)
 
+***
+
 ### LIVE 74 - 31/01/2021 - [VOD](https://youtu.be/MVe3n7kkQLI)
 
 Réalisation d'un support pour plusieurs bobines dans mon caisson d'imprimante 3D. 
@@ -68,6 +76,8 @@ Réalisation d'un support pour plusieurs bobines dans mon caisson d'imprimante 3
 * [Tuto FreeCAD](https://youtu.be/BXCA3jidTrM)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 
+***
+
 ### LIVE 73 - 24/01/2021 - [VOD](https://youtu.be/ZFFyH3atnfs)
 
 On prototype une base roulante du robot de combat afin de tester les moteurs et le pilotage.
@@ -76,11 +86,15 @@ On prototype une base roulante du robot de combat afin de tester les moteurs et 
 * [ESC WP1040](https://fr.aliexpress.com/item/32830742808.html)
 * [Fly Sky FSI6 - Version Black with IA10B](https://fr.aliexpress.com/item/32888627319.html)
 
+***
+
 ### LIVE 72 - 17/01/2021 - [VOD.1](https://youtu.be/ZFFyH3atnfs)|[VOD.2](https://youtu.be/r6Bz0yhEe-o) 
 
 On continue de travailler sur le robot de combat V3 de la makerfight. Câblage des moteurs, modélisation du support d'arme, réflexion sur la forme globale du robot.
 
 * [Outil de dimensionnement moteur](https://www.robotshop.com/community/blog/show/dimensionnement-dun-moteur-dentranement)
+
+***
 
 ### LIVE 71 - 10/01/2021 - [VOD.1](https://youtu.be/5ZMDCsqFJoA)|[VOD.2](https://youtu.be/95MLfDCPFwc)|[VOD.3](https://youtu.be/1HyQj9mJUPM)
 
