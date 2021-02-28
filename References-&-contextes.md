@@ -21,6 +21,7 @@ Je mets aussi le lien vers la vidéo récente de Melkano (même si on ferra diff
 * [Table de thermoformage Melkano](https://youtu.be/rydyMvtxsMI)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+* [Macro zoom Spreadsheet FreeCAD](https://forum.freecadweb.org/viewtopic.php?f=3&t=48517#p415745)
 
 ***
 
