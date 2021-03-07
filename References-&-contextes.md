@@ -25,6 +25,7 @@ Ce soir on assemble un prototype de table de thermoformage et on essaye cette te
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
 * [Cours sur le thermoformage](http://plasturgiejp.free.fr/atelier%20plasturgie/thermoformage/cours%20sur%20le%20thermoformage.pdf)
 * [Manuel Mayku FormBox](https://www.makershop.fr/index.php?controller=attachment&id_attachment=936)
+* [Feuille PVC 300 microns](https://amzn.to/3kRMwpf)
 
 ***
 
