@@ -8,6 +8,8 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ### LIVE 79 - 07/03/2021
 
+Ce soir on assemble un prototype de table de thermoformage et on essaye cette technique :) 
+
 **Liens du recap :**
 * [Annulation Makerfight](https://www.makerfight.fr/blog/makerfight/makerfight-2021-est-reporte-pour-cause-de-covid19-1302/)
 * [LabSud Montpellier - Service civique](https://www.service-civique.gouv.fr/missions/padawan-fab-manager)
