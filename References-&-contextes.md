@@ -6,7 +6,24 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ***
 
-### LIVE 78 - 28/02/2021 
+### LIVE 79 - 07/03/2021
+
+**Liens du recap :**
+* [Annulation Makerfight](https://www.makerfight.fr/blog/makerfight/makerfight-2021-est-reporte-pour-cause-de-covid19-1302/)
+* [LabSud Montpellier - Service scivique](https://www.service-civique.gouv.fr/missions/padawan-fab-manager)
+* [Box generator 1.3](https://github.com/nadarbreicq/Barbatronic/tree/master/boxGenerator)
+* [Issue linux et Mac pour la boite paramétrique](https://github.com/nadarbreicq/Barbatronic/issues/3)
+* [Commentaire de stéphane sur Laser Cut Interlocking](https://github.com/execuc/LCInterlocking)
+
+**Liens du live :**
+* [Table de thermoformage Melkano](https://youtu.be/rydyMvtxsMI)
+* [Nouvelle vidéo de melkano](https://www.youtube.com/watch?v=Ac1anjZfrdY)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+
+***
+
+### LIVE 78 - 28/02/2021 - [VOD](https://t.co/wF3UwUz3IY?amp=1)
 
 Dans le live de ce soir, on conçoit un fichier de boite paramétrique découpable au laser sous FreeCAD. Le but sera de pouvoir générer facilement et rapidement des modèles de boites, notamment pour la réalisation d'une table d'aspiration de thermoformage; Table que l'on utilisera pour le projet d'hovercraft mais pas que ;) 
 Je mets aussi le lien vers la vidéo récente de Melkano (même si on ferra différemment avec la découpeuse laser ;) )
