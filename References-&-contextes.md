@@ -10,7 +10,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 **Liens du recap :**
 * [Annulation Makerfight](https://www.makerfight.fr/blog/makerfight/makerfight-2021-est-reporte-pour-cause-de-covid19-1302/)
-* [LabSud Montpellier - Service scivique](https://www.service-civique.gouv.fr/missions/padawan-fab-manager)
+* [LabSud Montpellier - Service civique](https://www.service-civique.gouv.fr/missions/padawan-fab-manager)
 * [Box generator 1.3](https://github.com/nadarbreicq/Barbatronic/tree/master/boxGenerator)
 * [Issue linux et Mac pour la boite paramétrique](https://github.com/nadarbreicq/Barbatronic/issues/3)
 * [Commentaire de stéphane sur Laser Cut Interlocking](https://github.com/execuc/LCInterlocking)
