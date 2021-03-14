@@ -23,7 +23,7 @@ Ce soir, Live en deux parties : on revient sur la vidéo dernièrement sortie su
 * [Site de l'équipe des Karibous](www.leskaribous.fr)
 * [Roue Omnidirectionnelle / Holonome 60mm](https://www.robotshop.com/eu/fr/roue-omni-aluminium-60mm.html)
 * [Plans de la roue](https://www.robotshop.com/media/files/pdf/datasheet-14145_1.pdf)
-* [Monteur NEMA 23 - 23HS16-0884S](https://www.omc-stepperonline.com/nema-23-stepper-motor/nema-23-bipolar-1-8deg-0-6nm-85oz-in-0-88a-6-6v-57x57x41mm-4-wires.html?mfp=184-frame-size-mm%5B57%20x%2057%5D%2C183-body-length-mm%5B41%2C42%5D)
+* [Moteur NEMA 23 - 23HS16-0884S](https://www.omc-stepperonline.com/nema-23-stepper-motor/nema-23-bipolar-1-8deg-0-6nm-85oz-in-0-88a-6-6v-57x57x41mm-4-wires.html?mfp=184-frame-size-mm%5B57%20x%2057%5D%2C183-body-length-mm%5B41%2C42%5D)
 * [Poulie T5 - 14 dents](https://www.gotronic.fr/art-poulie-crantee-14-dents-tp14t5-25056.htm)
 * [Plan poulie synchrone T5](https://fr.misumi-ec.com/vona2/detail/110300406820/#)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
