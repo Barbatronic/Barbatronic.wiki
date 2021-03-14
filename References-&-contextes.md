@@ -6,7 +6,31 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ***
 
-### LIVE 79 - 07/03/2021
+### LIVE 80 - 14/03/2021
+
+Ce soir, Live en deux parties : on revient sur la vidéo dernièrement sortie sur la table de thermoformage, puis on commencera un prototype de propulsion omnidirectionnelle pour la Coupe de France de robotique. 
+
+**Liens du recap :**
+* [Table de laser K40 motorisée de @FredericGuiet](https://github.com/fguiet/k40-laser/blob/master/motorized-bed/motorized-bed-upgrade.md)
+* [Thread modification laser K40 de @matthieu_salvat](https://twitter.com/matthieu_salvat/status/1370641000327229447)
+* [Rediffusion du live 79](https://t.co/s0UV5HO2Rh?amp=1)
+* [Dernière vidéo sur la chaine : Thermoformage](https://youtu.be/K_P7ymehPCs)
+
+**Liens du live :**
+* [Coupe de France de robotique](https://www.coupederobotique.fr/)
+* [Dimensionner un moteur](https://www.robotshop.com/community/blog/show/dimensionnement-dun-moteur-dentranement)
+* [Site de l'équipe des Karibous](www.leskaribous.fr)
+* [Roue Omnidirectionnelle / Holonome 60mm](https://www.robotshop.com/eu/fr/roue-omni-aluminium-60mm.html)
+* [Plans de la roue](https://www.robotshop.com/media/files/pdf/datasheet-14145_1.pdf)
+* [Monteur NEMA 23 - 23HS16-0884S](https://www.omc-stepperonline.com/nema-23-stepper-motor/nema-23-bipolar-1-8deg-0-6nm-85oz-in-0-88a-6-6v-57x57x41mm-4-wires.html?mfp=184-frame-size-mm%5B57%20x%2057%5D%2C183-body-length-mm%5B41%2C42%5D)
+* [Poulie T5 - 14 dents](https://www.gotronic.fr/art-poulie-crantee-14-dents-tp14t5-25056.htm)
+* [Plan poulie synchrone T5](https://fr.misumi-ec.com/vona2/detail/110300406820/#)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
+
+### LIVE 79 - 07/03/2021 - [VOD](https://t.co/s0UV5HO2Rh?amp=1)
 
 Ce soir on assemble un prototype de table de thermoformage et on essaye cette technique :) 
 
