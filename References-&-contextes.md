@@ -15,6 +15,7 @@ Ce soir, Live en deux parties : on revient sur la vidéo dernièrement sortie su
 * [Thread modification laser K40 de @matthieu_salvat](https://twitter.com/matthieu_salvat/status/1370641000327229447)
 * [Rediffusion du live 79](https://t.co/s0UV5HO2Rh?amp=1)
 * [Dernière vidéo sur la chaine : Thermoformage](https://youtu.be/K_P7ymehPCs)
+* [Fichiers sources de la table de thermoformage](https://github.com/nadarbreicq/Barbatronic/tree/master/table%20thermoformage)
 
 **Liens du live :**
 * [Coupe de France de robotique](https://www.coupederobotique.fr/)
