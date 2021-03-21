@@ -5,7 +5,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 
 ***
-### LIVE 80 - 14/03/2021 - [VOD](https://youtu.be/01SF2QdBqAI)
+### LIVE 81 - 21/03/2021
 
 Ce soir on fait joujou avec nos nouvelle roues holonome, on termine la CAO du prototype, on découpe au laser et on assemble :) 
 
@@ -21,7 +21,7 @@ Ce soir on fait joujou avec nos nouvelle roues holonome, on termine la CAO du pr
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 
 ***
-### LIVE 80 - 14/03/2021
+### LIVE 80 - 14/03/2021 - [VOD](https://youtu.be/01SF2QdBqAI)
 
 Ce soir, Live en deux parties : on revient sur la vidéo dernièrement sortie sur la table de thermoformage, puis on commencera un prototype de propulsion omnidirectionnelle pour la Coupe de France de robotique. 
 
