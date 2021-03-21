@@ -17,7 +17,7 @@ Ce soir on fait joujou avec nos nouvelle roues holonome, on termine la CAO du pr
 
 * [Tous les liens du live précédent](https://github.com/nadarbreicq/Barbatronic/wiki/References-&-contextes#live-80---14032021---vod)
 * [MKS SERVO57B](https://fr.aliexpress.com/item/4000165230349.html)
-* [Démo de fonctionnement du MKS SERVOXXX](https://youtu.be/MS7HIlEWLmk)
+* [Démo de fonctionnement du MKS SERVO42](https://youtu.be/MS7HIlEWLmk)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 
