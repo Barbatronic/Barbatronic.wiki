@@ -5,7 +5,22 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 
 ***
+### LIVE 80 - 14/03/2021 - [VOD](https://youtu.be/01SF2QdBqAI)
 
+Ce soir on fait joujou avec nos nouvelle roues holonome, on termine la CAO du prototype, on découpe au laser et on assemble :) 
+
+**Liens de recap :**
+* [Report de la coupe de Robotique](https://www.coupederobotique.fr/)
+* [Changement de rythme ! Répondez au sondage !](https://www.twitch.tv/popout/barbatroniclive/extensions/fr22g90tzrvi91eevh5ipehxbko7gd/panel)
+
+**Liens de Live :**
+
+* Tous les liens du live précédent
+* [MKS SERVO57B](https://fr.aliexpress.com/item/4000165230349.html)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
 ### LIVE 80 - 14/03/2021
 
 Ce soir, Live en deux parties : on revient sur la vidéo dernièrement sortie sur la table de thermoformage, puis on commencera un prototype de propulsion omnidirectionnelle pour la Coupe de France de robotique. 
