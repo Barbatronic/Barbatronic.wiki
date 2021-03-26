@@ -5,6 +5,22 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 
 ***
+### LIVE 82 - 26/03/2021
+
+Ce soir on démonte le robot de la coupe de robotique 2020 pour préparer la version holonome.
+
+**Liens de recap :**
+* [Sortie de la V0.19.1 FreeCAD](https://wiki.freecadweb.org/Release_notes_0.19/fr)
+* [MKS SERVO57B](https://fr.aliexpress.com/item/4000165230349.html)
+* [pistolet à air chaud 8858-I 887](https://fr.aliexpress.com/item/32920981752.html)
+* [Protopotes : Live avec Pimento le 27/03 - Découverte FreeCAD](https://www.twitch.tv/protopotes)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](coupederobotique.fr)
+* [Makerbeam](https://www.makerbeam.com/)
+
+***
 ### LIVE 81 - 21/03/2021
 
 Ce soir on fait joujou avec nos nouvelle roues holonome, on termine la CAO du prototype, on découpe au laser et on assemble :) 
