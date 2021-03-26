@@ -17,7 +17,7 @@ Ce soir on démonte le robot de la coupe de robotique 2020 pour préparer la ver
 
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
-* [Coupe de France de robotique](coupederobotique.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
 * [Makerbeam](https://www.makerbeam.com/)
 
 ***
