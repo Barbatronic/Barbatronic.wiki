@@ -5,6 +5,18 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 
 ***
+### LIVE 83 - 02/04/2021
+
+Ce soir on continue la modélisation du robot holonome pour la coupe de France de robotique.
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [Makerbeam](https://www.makerbeam.com/)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
 ### LIVE 82 - 26/03/2021
 
 Ce soir on démonte le robot de la coupe de robotique 2020 pour préparer la version holonome.
