@@ -8,10 +8,6 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 On commence l'assemblage du robot de la coupe de France de robotique 2021.
 
-ToDo:
-[] Lancer des impressions
-[] Découper les dernières pièces au laser
-
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
