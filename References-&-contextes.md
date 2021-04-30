@@ -4,7 +4,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
-### LIVE 86 - 23/04/2021
+### LIVE 87 - 23/04/2021
 
 Demo de mouvement du robot holonome et on commence le design d'un actionneur simple.
 
