@@ -10,8 +10,8 @@ Demo de mouvement du robot holonome et on commence le design d'un actionneur sim
 
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
-* [Inspiration code holonome](https://github.com/WickedDevice/OmniWheelControl/blob/master/OmniWheelControl.ino)
 * [Coupe de France de robotique](https://coupederobotique.fr)
+* [Inspiration code holonome](https://github.com/WickedDevice/OmniWheelControl/blob/master/OmniWheelControl.ino)
 * [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 
