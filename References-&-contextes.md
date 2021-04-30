@@ -6,6 +6,17 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ### LIVE 86 - 23/04/2021
 
+Demo de mouvement du robot holonome et on commence le design d'un actionneur simple.
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
+### LIVE 86 - 23/04/2021
+
 On continue l'assemblage du robot de la coupe de France de robotique 2021, et peut être... un peu de mouvement ? :)
 
 **Liens de Live :**
