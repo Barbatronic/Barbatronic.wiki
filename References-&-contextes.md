@@ -8,7 +8,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 On continue le robot holonome et on travaille sur le mat de balise pour détecter l'adversaire.
 
-**Liens de recap :**
+**Liens du recap :**
 * [Nouvelle version de FreeCAD RT](https://github.com/realthunder/FreeCAD_assembly3/releases)
 
 **Liens de Live :**
