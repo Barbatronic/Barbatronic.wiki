@@ -4,6 +4,20 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 88 - 07/05/2021
+
+On continue le robot holonome et on travaille sur le mat de balise pour détecter l'adversaire.
+
+**Liens de recap :**
+* [Nouvelle version de FreeCAD RT](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [Inspiration code holonome](https://github.com/WickedDevice/OmniWheelControl/blob/master/OmniWheelControl.ino)
+* [Musique du live - StreamBeats - Harris Heller](https://www.streambeats.com/)
+
+***
 ### LIVE 87 - 23/04/2021
 
 Demo de mouvement du robot holonome et on commence le design d'un actionneur simple.
