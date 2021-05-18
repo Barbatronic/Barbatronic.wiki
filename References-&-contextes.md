@@ -4,6 +4,16 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 89 - xx/xx/2021
+
+**Liens du recap :**
+* [James Burton video - Ball shaped wheels](https://youtu.be/rHDCIng0Wak)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+
+***
 ### LIVE 88 - 07/05/2021
 
 On continue le robot holonome et on travaille sur le mat de balise pour détecter l'adversaire.
