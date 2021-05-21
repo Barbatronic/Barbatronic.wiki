@@ -4,7 +4,9 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
-### LIVE 89 - xx/xx/2021
+### LIVE 89 - 21/05/2021
+
+Ce soir on fait une carte de A à Z pour l'adaptation de signal de mes capteurs : schéma, routage, gravure et soudure (gros challenge niveau temps :) )
 
 **Liens du recap :**
 * [James Burton video - Ball shaped wheels](https://youtu.be/rHDCIng0Wak)
@@ -12,6 +14,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
+* [Optocoupleur - ACPL-227-56BE](https://fr.farnell.com/broadcom-limited/acpl-227-56be/optocoupler-dual-smd-dc-i-p-vde/dp/1634753)
 
 ***
 ### LIVE 88 - 07/05/2021
