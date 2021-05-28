@@ -4,6 +4,17 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 90 - 28/05/2021
+
+Ce soir on règle les déplacement chelous de notre robot... Et ça va pas être de la tarte :D
+
+**Liens du recap :**
+* [Devenir Bénévole de la coupe !](https://www.coupederobotique.fr/benevole/)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+
 ### LIVE 89 - 21/05/2021
 
 Ce soir on fait une carte de A à Z pour l'adaptation de signal de mes capteurs : schéma, routage, gravure et soudure (gros challenge niveau temps :) )
