@@ -4,6 +4,19 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 91 - 04/06/2021
+
+La coupe approche à grand pas et on est pas encore super au point... Faisons la liste de ce qu'il nous reste
+
+**Liens du recap :**
+* [Devenir Bénévole de la coupe !](https://www.coupederobotique.fr/benevole/)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [Check-list de la coupe](https://www.coupederobotique.fr/wp-content/uploads/E2021_Memento_Homologuation_FR.pdf)
+
+***
 ### LIVE 90 - 28/05/2021
 
 Ce soir on règle les déplacement chelous de notre robot... Et ça va pas être de la tarte :D
