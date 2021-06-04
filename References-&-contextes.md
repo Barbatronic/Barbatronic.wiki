@@ -15,6 +15,7 @@ La coupe approche à grand pas et on est pas encore super au point... Faisons la
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
 * [Check-list de la coupe](https://www.coupederobotique.fr/wp-content/uploads/E2021_Memento_Homologuation_FR.pdf)
+* [ToDo List de la coupe](ToDo-list-de-la-coupe)
 
 ***
 ### LIVE 90 - 28/05/2021
