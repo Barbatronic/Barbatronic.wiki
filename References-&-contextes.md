@@ -6,7 +6,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ### LIVE 91 - 04/06/2021
 
-* [] test
+* [ ] test
 * [x] test
 
 La coupe approche à grand pas et on est pas encore super au point... Faisons la liste de ce qu'il nous reste
