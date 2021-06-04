@@ -11,6 +11,7 @@
 **Les projets:**
 
 * [Laser K40](Laser-K40)
+* [ToDo list de la coupe](ToDo-list-de-la-coupe)
 
 **Les logiciels:**
 
