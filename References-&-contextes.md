@@ -3,6 +3,19 @@
 Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref` ou `!contexte`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
+
+***
+### LIVE 92 - 11/06/2021
+
+Ce soir on se lance dans un nouveau petit projet de robotique. Un peu de teasing :) En vrai je suis à la bourre pour préparer le live donc on ferra le wiki en même temps :D :D 
+
+**Liens du recap :**
+* [Devenir Bénévole de la coupe !](https://www.coupederobotique.fr/benevole/)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+
 ***
 ### LIVE 91 - 04/06/2021
 
