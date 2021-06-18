@@ -5,6 +5,20 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 
 ***
+### LIVE 93 - 18/06/2021
+
+Dans ce live on essaye d'avancer un max sur les petits détails des robots de la coupe... ça s'appelle le 80/20 et c'est pas rigolo :D 
+
+**Liens du recap :**
+* [Devenir Bénévole de la coupe !](https://www.coupederobotique.fr/benevole/)
+* [FreeCAD France - Twitch](https://www.twitch.tv/freecadfrance)
+* [Nadieh Bremer](http://fabacademy.org/2021/labs/waag/students/nadieh-bremer/)
+
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+
 ### LIVE 92 - 11/06/2021
 
 Ce soir on se lance dans un nouveau petit projet de robotique. Un peu de teasing :) En vrai je suis à la bourre pour préparer le live donc on ferra le wiki en même temps :D :D 
