@@ -3,6 +3,20 @@
 Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref` ou `!contexte`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
+***
+### LIVE 94 - 25/06/2021
+
+Il est temps de finir ce maudit Phare pour la coupe de France de robotique ! Et on a un soucis de taille puisque la solution de batterie imaginée dans un précédent live n'est pas suffisante... 
+
+**Liens du recap :**
+* [Devenir Bénévole de la coupe !](https://www.coupederobotique.fr/benevole/)
+* [FreeCAD France - Twitch](https://www.twitch.tv/freecadfrance)
+* [James Bruton - Continually Variable Transmission with Clutch & Reverse](https://youtu.be/KXb1gDpeq-Y)
+* [Almisuifre](https://www.twitch.tv/almisuifre)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
 
 ***
 ### LIVE 93 - 18/06/2021
@@ -19,6 +33,7 @@ Dans ce live on essaye d'avancer un max sur les petits détails des robots de la
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
 
+***
 ### LIVE 92 - 11/06/2021
 
 Ce soir on se lance dans un nouveau petit projet de robotique. Un peu de teasing :) En vrai je suis à la bourre pour préparer le live donc on ferra le wiki en même temps :D :D 
