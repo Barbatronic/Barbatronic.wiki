@@ -4,6 +4,20 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 95 - 2/07/2021
+
+Une boite à robot façon Zelda :D 
+
+**Liens du recap :**
+* [Devenir Bénévole de la coupe !](https://www.coupederobotique.fr/benevole/)
+* [Nouvelle vidéo de Nexus VI](https://t.co/jk6miscrk4?amp=1)
+* [Nouveau Sponsor Debamax](https://twitter.com/debamax)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+
+***
 ### LIVE 94 - 25/06/2021
 
 Il est temps de finir ce maudit Phare pour la coupe de France de robotique ! Et on a un soucis de taille puisque la solution de batterie imaginée dans un précédent live n'est pas suffisante... 
