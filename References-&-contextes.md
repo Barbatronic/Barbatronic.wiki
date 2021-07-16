@@ -4,6 +4,27 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 96 - 16/07/2021
+
+Retour sur la coupe de France de robotique !! 
+
+**Les matchs :**
+* [Série 1](https://www.youtube.com/watch?v=ZFVgK0XuA1k)
+* [Série 2](https://www.youtube.com/watch?v=wFiX42pIlPI)
+* [Série 3](https://www.youtube.com/watch?v=4GzkwMop-ps)
+* [Série 4](https://www.youtube.com/watch?v=JxFavgg8Ro8)
+* [Série 5](https://www.youtube.com/watch?v=-7Uy96LrEiw)
+* [Série 6](https://www.youtube.com/watch?v=ig4MHUossfo)
+* [Finales](https://youtu.be/7C_RBSw67g4)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [Debamax](https://twitter.com/debamax)
+* [Gotronic](https://www.gotronic.fr/)
+* [MakerBeam](https://www.makerbeam.com/)
+
+***
 ### LIVE 95 - 2/07/2021
 
 Une boite à robot façon Zelda :D 
