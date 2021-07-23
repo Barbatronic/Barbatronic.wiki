@@ -4,6 +4,16 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+### LIVE 97 - 23/07/2021
+
+On commence la V3 de la carte électronique de nos robots pour la coupe de France de robotique.
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [KiCAD](https://www.kicad.org)
+
+***
 ### LIVE 96 - 16/07/2021
 
 Retour sur la coupe de France de robotique !! 
