@@ -11,6 +11,7 @@ On commence la V3 de la carte électronique de nos robots pour la coupe de Franc
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
+* [Teensy PJRC](https://www.pjrc.com/teensy/)
 * [KiCAD](https://www.kicad.org)
 
 ***
