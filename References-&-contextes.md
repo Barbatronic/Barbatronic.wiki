@@ -4,6 +4,24 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
 ***
+## SAISON 3 - 2021-22
+
+***
+### LIVE 98 - 22/08/2021
+
+**Liens de recap :**
+* [Les Machines de Nantes](https://www.lesmachines-nantes.fr)
+* [Boston Dynamics - Atlas](https://www.youtube.com/watch?v=TnGlZ2z1jsI)
+* Teslabot :[1](https://www.phonandroid.com/elon-musk-devoile-tesla-bot-robot-futuriste-ia-voitures-tesla.html) [2](https://www.youtube.com/watch?v=HUP6Z5voiS8)
+* [StarWars Vision](https://www.youtube.com/watch?v=kJOYvI9U9FM)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+***
 ### LIVE 97 - 23/07/2021
 
 On commence la V3 de la carte électronique de nos robots pour la coupe de France de robotique.
@@ -15,6 +33,7 @@ On commence la V3 de la carte électronique de nos robots pour la coupe de Franc
 * [KiCAD](https://www.kicad.org)
 
 ***
+
 ### LIVE 96 - 16/07/2021
 
 Retour sur la coupe de France de robotique !! 
