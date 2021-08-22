@@ -11,7 +11,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 **Liens de recap :**
 * [Les Machines de Nantes](https://www.lesmachines-nantes.fr)
-* [Boston Dynamics - Atlas](https://www.youtube.com/watch?v=TnGlZ2z1jsI)
+* [Boston Dynamics - Atlas](https://www.youtube.com/watch?v=tF4DML7FIWk)
 * Teslabot :[1](https://www.phonandroid.com/elon-musk-devoile-tesla-bot-robot-futuriste-ia-voitures-tesla.html) [2](https://www.youtube.com/watch?v=HUP6Z5voiS8)
 * [StarWars Vision](https://www.youtube.com/watch?v=kJOYvI9U9FM)
 
