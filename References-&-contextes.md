@@ -14,6 +14,10 @@ Hey ! Ce soir on commence la Modélisation de la nouvelle base holonome sous Fre
 
 La 100eme approche ! N'hésitez pas à passer sur le [Discord](http://discord.gg/w7ydKkH) et à montrer des projets dont vous êtes fier dans la rubrique "live-100" afin que je les présente en live la semaine prochaine !
 
+**Lien du recap'**
+* [FreeCAD - OpticsWorkbench](https://github.com/chbergmann/OpticsWorkbench)
+* [Le Discord de Barba](http://discord.gg/w7ydKkH)
+
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
