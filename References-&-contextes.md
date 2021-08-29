@@ -2,9 +2,23 @@
 
 Pendant les streams sur Twitch vous pouvez accéder à cette page avec la commande `!ref` ou `!contexte`. Cette page recense les liens supports du stream mais également un bref aperçu du sujet du live. 
 
-[Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic)
+[Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic) | [Discord](http://discord.gg/w7ydKkH)
 ***
 ## SAISON 3 - 2021-22
+
+***
+
+### LIVE 99 - 29/08/2021
+
+Hey ! Ce soir on commence la Modélisation de la nouvelle base holonome sous FreeCAD !
+
+La 100eme approche ! N'hésitez pas à passer sur le [Discord](http://discord.gg/w7ydKkH) et à montrer des projets dont vous êtes fier dans la rubrique "live-100" afin que je les présente en live la semaine prochaine !
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
 
 ***
 ### LIVE 98 - 22/08/2021
