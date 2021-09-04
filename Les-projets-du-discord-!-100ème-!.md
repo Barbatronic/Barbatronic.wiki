@@ -39,7 +39,170 @@ Le tout avec des façades de boîtier et des boutons de réglage du volume impri
 ![](https://cdn.discordapp.com/attachments/880474736428204042/881615386993360896/20210829_205136.jpg)
 
 
+## I'm not SirenHead
 
+Bon je présente mon petit projet : à la base et en théorie un robot d'exploration pour des zones difficiles, en pratique un bac à sable géant où je test toutes les méthodes mécanismes et systèmes qui attirent mon attention, du chassis en AU4G découpé au jet d'eau aux essais de programmation de C++ en passant par de la miniaturisation de train épi en découpe laser, ça c'était les premiers dessins ( que j'ai du dessiner il y a un peu moins de 3ans )
 
+![](https://cdn.discordapp.com/attachments/880474736428204042/881877268383805480/240938183_4260244570677451_4353780628870174509_n.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/881877282552168478/240813233_2738748716427312_7835149426427702542_n.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/881877288973643776/240983350_553972776035701_4598906949512018004_n.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/881877518850867230/cap1.PNG)
+![](https://cdn.discordapp.com/attachments/880474736428204042/881877522059517952/cap2.PNG)
+(bon, ca c'est un dessin, en pratique ça ressemble plutot à ca, et je suis encore à des années lumières de le faire fonctionner de manière fiable, mais ce reste LE projet qui va me suivre pour mes années d'études :muscle: )
+![](https://cdn.discordapp.com/attachments/880474736428204042/881878443313221652/20210401_151844.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/881878462271471616/20210401_152041.jpg)
 
+## Nao-Tumu
+
+Bon, de mon coté, je suis en train de développé un logiciel en Python que j'ai nommé  Choreograph permettant le paramétrage de robots à base de servo-moteur.
+L'idée est de décrire son robot suivant un format JSON, puis relié par USB, de modifier les positions de chaque servo en temps réel afin de créer des positions, puis par des fonctions de transfert entre chacune, de créer des mouvements. Le tout exportable en langage C permettant d’intégrer ces positions directement dans vos propre programmes.
+Tous les détails et vidéos sur [https://github.com/Nao974/choreograph-git](https://github.com/Nao974/choreograph-git)
+Logiciel en action sur cette video: [https://youtu.be/Ve35dOHQbLI?t=43](https://youtu.be/Ve35dOHQbLI?t=43)
+
+L'autre projet en cours, et la modification des pattes du robot SpotMicro afin de rajouter un capteur de pression pour avoir un retour sur les infos suivants:
+- Si elle touche le sol (booléen True / False)
+- La force exercée sur celle ci
+- Et à un instant "t" la direction de la force exercée (pression // relâchement)
+Tous les détails sur les tests, de l'impression en TPU au moulage de Silicone, de différents capteurs de pression, etc..: [https://github.com/Nao974/SpotMicro_New-Leg_with_Pressure-Sensor](https://github.com/Nao974/SpotMicro_New-Leg_with_Pressure-Sensor)
+Le 1er prototype: [https://youtu.be/5eInNg3Okts](https://youtu.be/5eInNg3Okts)
+
+## Guillaume9433
+
+Bon alors à mon tour: je me suis fabriquer ma propre imprimante 3d, fortement inspiré d une ender3. J ai récupéré des profils alu , la quincaille, et acheté la carte mère, mais j ai usiné les différentes plaques, la hothend, fait le cablage.
+Alors c'est pas une finition pro, mais ca imprime bien, pla abs petg, pas encore testé le tpu, il faudrai que je passe en direct drive.
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/883056299972116500/IMG_20210902_200730.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883056330422747167/IMG_20210902_200807.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883056366770593822/IMG_20210902_201300.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883056396847951982/IMG_20210902_201406.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883056428154257428/IMG_20210902_201933.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883056459036893224/IMG_20210902_202020.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883057040031907840/20210902_203209.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883057040350670858/20210902_203306.jpg)
+
+## nj1337
+
+de mon côté je fabrique une voron 2.4 depuis les plans et avec quelques ajustements de ma part
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/883126377740640326/IMG_20210903_010738.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/883126411362193478/IMG_20210902_182257.jpg)
+
+et aussi un pti robot terrestre que je bidouille à mes heures perdues..
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/883126591381716992/IMG_20210903_010723.jpg)
+
+la y a pas grand chose toute la partie électronique et software sont sur un bench et en cours de dev,  j utilise 2 teensy et un jetson nano
+il devrait avoir un bras, que je compte piloter avec des moteurs harmonique mais j'en suis pas la.. lol
+
+## d0rdure
+
+Salut les amis je partage les premières images de mon robot radio piloté. J’ai utilisé les  moteurs de perceuse Leroy Merlin comme conseillé par Barda 2 petits ESC 60A, un mixer avec gyro et un récepteur radio 4ch frsky pour utiliser la radio commande de mes drones. Les essais du premier proton sont plutôt agréables, manque un peu de pêche mais je conduis plutôt bien. 
+
+![](https://cdn.discordapp.com/attachments/700601089145307226/822612217143754752/IMG_8069.JPG)
+![](https://cdn.discordapp.com/attachments/700601089145307226/822612230527778866/IMG_8073.JPG)
+
+## Mesker 140
+
+![](https://cdn.discordapp.com/attachments/700601089145307226/757299506281709608/IMG_20200914_060926.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/757321435961098341/IMG_20200920_211857.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/777141967686467584/IMG_20201114_130257.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/777142164378353674/IMG_20201114_130323.jpg)
+
+## triman
+
+![](https://cdn.discordapp.com/attachments/700601089145307226/736724422429507704/IMG_20200726_011856.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/737458990103134328/IMG_20200728_015743.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/737458991336259684/IMG_20200728_015803.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/737730412088131654/IMG_20200728_195557.jpg)
+
+## Nesnes
+
+![](https://cdn.discordapp.com/attachments/700601089145307226/729297205600714762/image0.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/729297206275735602/image1.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/729297206859005992/image2.jpg)
+![](https://cdn.discordapp.com/attachments/700601089145307226/729297207261528114/image3.jpg)
+
+## benjamin bulle
+
+Je souhaitais vous faire part de mon ptit projet bien sympa du moment : la réalisation d'un vrai faux Full metal planet, jeu de societé cultissime mais rare et donc bien cher. Merci à Eric Albert [http://eric.alber.free.fr/wiki/doku.php/full_metal_planete](http://eric.alber.free.fr/wiki/doku.php/full_metal_planete)
+Sur le jeu original ce sont des cartes qui disent à quelle marrée on est et charge au joueur de ne pas utiliser les pièces bloquées à ce moment là. J'ai réfléchi à découper la surface en eau supplémentaire pour matérialiser les marée haute au moins. Mais je me dis que c'est pas pratique car ça suppose d'enlever les pièces, mettre le plateau suppl et remettre les pièce au bon endroit. Faire ça à chaque tour n'est pas jouable je pense
+
+![](https://cdn.discordapp.com/attachments/776190582828695553/869719885314392074/IMG_20210727_004656.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/869719885708677120/IMG_20210727_004646.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/869719885989691392/IMG_20210727_004638.jpg)
+
+## Laikyx
+
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627874160312360/IMG_20210619_124833.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627874438316073/IMG_20210607_235608.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627874705178654/IMG_20210522_140517.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627874957623326/IMG_20210522_135501.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627875222257684/IMG_20210522_135517.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627875439837194/IMG_20210522_135407.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627875687956510/IMG_20210522_134848.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627876207132702/IMG_20210522_134635.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/856627876476616744/IMG_20210512_172540.jpg)
+
+pour les miroirs faut faire attention il faut protéger la partie miroirs ou l'on a gravé avant qu'il prennent l'humidité
+Oxydation
+La pulvérisation de la partie réfléchissante augmente grandement sont intolérance a l'humidité surtout si vous en faites des dessous de verre mais c'est apparue de façon moin marquée sur d'autres miroirs qui n'était pas exposer directement à l'eau
+Utilisez de la peinture a base de solvant type white spirit multi support souvent quand sa tien sur du métal sa tien partout mais vous allez perdre le côté transparent appliquer la première couche à la sortie de la machine puis la deuxième rapidement derrière car quand la peinture va tirer de petites aspérités voont se former et op => humidité => oxydation => tâche marron appliques 2 ,3 voir 4 couche suivant le niveau de protection souhaitez
+Si vous voulez garder le côté transparent j'ai utilisé du vernis pu pour bois mais là je ne garantis rien même si pour l'un de mes miroirs sa a très bien fonctionné
+
+![](https://cdn.discordapp.com/attachments/776190582828695553/856629361242406932/20210525_193538.jpg)
+
+## Avataar120
+
+[https://lasercutting.avataar120.com/2021/04/17/shield-grbl-esp32-k40/](https://lasercutting.avataar120.com/2021/04/17/shield-grbl-esp32-k40/)
+![](https://i2.wp.com/lasercutting.avataar120.com/wp-content/uploads/2021/04/image-9.png?w=824&ssl=1)
+![](https://cdn.discordapp.com/attachments/776190582828695553/837729436869722132/IMG_20210430_183121.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/821385239238148166/IMG_20210316_151108.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/799952800201179136/unknown.png)
+![](https://cdn.discordapp.com/attachments/776190582828695553/799011398683852810/IMG_20210113_212505.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/802655286237069312/IMG_20210123_215250.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/811675022007336990/IMG-20210216-WA0007.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/812433650532220959/IMG_20210219_222042.jpg)
+[https://discordapp.com/channels/695209598759469076/776190582828695553/812450741263663144](https://discordapp.com/channels/695209598759469076/776190582828695553/812450741263663144)
+
+## Masterz
+
+[https://geeksmithing.com/rotary/](https://geeksmithing.com/rotary/)
+![](http://kmikaz.fr/IMG_20210109_203804.jpg)
+
+## benjamin bulle
+
+Merci a @Masterz pour les lien. Rotary axis fait maison à partir de récup. MDF (oui encore...) Moteur du "petit"laser bleu 5W. Roulement à bille de roller et axe métalique d'étendoire à linge. Petit plus, j'ai utilisé aussi les vis des roues du roller (quitte à faire le diametre est le bon) et utilisé une tige filletée 6mm pour placo pour fixer le tout. Courroie faite maison a partir de la commande pour l'axe X. Idéal pour donner du grip aux roues.
+
+![](https://cdn.discordapp.com/attachments/776190582828695553/841259792298278922/20210510_123947.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/841259792697917450/20210510_124002.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/841259827773964328/20210510_124056.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/841259887471099904/20210510_124110.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/821738578576932924/IMG_20210317_144932.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/821725133038288907/IMG_20210317_135545.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/820395734212935700/IMG_20210313_184245.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/820395734791618650/IMG_20210313_182611.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/812959843626254366/IMG_20210131_214656_01.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/812959843899801610/IMG_20210131_214355_01.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/812822550089433132/IMG_20210207_182522_01.jpg)
+
+## Sokraft
+
+![](https://cdn.discordapp.com/attachments/776190582828695553/835223756431556608/IMG_1098.JPG)
+![](https://cdn.discordapp.com/attachments/776190582828695553/835223819655446538/IMG_1101.JPG)
+![](https://cdn.discordapp.com/attachments/776190582828695553/835223838282350652/IMG_1104.JPG)
+![](https://cdn.discordapp.com/attachments/776190582828695553/835223854358986772/IMG_1114.JPG)
+![](https://cdn.discordapp.com/attachments/776190582828695553/835223870432477254/IMG_1115.JPG)
+
+## Phix
+
+Basé sur un design d'Avatar120
+![](https://cdn.discordapp.com/attachments/776190582828695553/826157604119773284/20210329_201350.jpg)
+
+## Jacky P
+
+![](https://cdn.discordapp.com/attachments/776190582828695553/821372643479519253/IMG_20210316_140650.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/821372657546297364/IMG_20210316_140712.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/821372951009558568/IMG_20210316_140901.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/815657965776273468/IMG_20201116_203250.jpg)
+![](https://cdn.discordapp.com/attachments/776190582828695553/815653209867419658/IMG_20210208_172558.jpg)
 
