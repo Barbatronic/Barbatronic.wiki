@@ -9,6 +9,8 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ### LIVE 100 - 05/09/2021
 
+Ce soir c'est la 100ème ! Après un petit recap on passera en revue les projets des membres du discord de la chaine ! 
+
 **Lien du recap'**
 * [Webots - simulateur de robot](https://cyberbotics.com/#download)
 * [A Day Off Twitch](https://twitter.com/protopotes/status/1432991011945553921?s=20)
