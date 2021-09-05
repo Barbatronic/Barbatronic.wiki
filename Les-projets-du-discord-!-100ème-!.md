@@ -135,6 +135,22 @@ Et une fois fini j'ai déjà plein d'idées d'amélioration, mais vu à la vites
 Comme faire bouger le panier de gauche à droite, comme les vrais
 Et mettre une rallonge en hauteur : quelqu'un de très maladroit peut lancer le ballon derrière le basket arcade :eyes:
 
+## Edgar
+
+salut de mon coter cette année j'ai fabriquer un mini tank télécommander il n'est pas encore fini (j'ai fait une V1 qui ne me convenait pas j'ai tout démonter pour mieux refaire ) et la j'en suis a la V2 la V1 était commander par blynk cette fais je veux le télécommander avec un module nrf24l01
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/884143466232283136/image0.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884143466597195836/image1.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884143466991464448/image2.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884143821628260372/image0.jpg)
+
+pour la batterie c'est une batterie de visseuse a 15€
+pour les système de tir j'utilise un heng long mais il ne fonctionne pas donc si des personne on des idée pour tirée des bille de 6mm a moins de 20€
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/884144301813137488/image0.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884144302194843718/image1.jpg)
+
+
 ## d0rdure
 
 Salut les amis je partage les premières images de mon robot radio piloté. J’ai utilisé les  moteurs de perceuse Leroy Merlin comme conseillé par Barda 2 petits ESC 60A, un mixer avec gyro et un récepteur radio 4ch frsky pour utiliser la radio commande de mes drones. Les essais du premier proton sont plutôt agréables, manque un peu de pêche mais je conduis plutôt bien. 
