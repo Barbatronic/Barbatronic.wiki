@@ -149,6 +149,19 @@ pour les système de tir j'utilise un heng long mais il ne fonctionne pas donc s
 
 ![](https://cdn.discordapp.com/attachments/880474736428204042/884144301813137488/image0.jpg)
 ![](https://cdn.discordapp.com/attachments/880474736428204042/884144302194843718/image1.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884144931185242162/image0.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884144931587899412/image1.jpg)
+
+## Jivaa
+
+Vu que c'est ici que l'on présente ses projets , voici pratiquement mes deux plus gros projets personnels à ce stade : 
+- Un drone fait maison AVEC une carte de vol maison : Projet mis en pause jusqu'à nouvel ordre, ça demande beaucoup de travail de créer les algorithmes de stabilisation :slight_smile:
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/884145617981562950/DSC01088.JPG)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884145641335439400/DSC01089.JPG)
+
+Il a eu le droit à plusieurs "version" de "cartes de vol" déjà et ça risque encore d'évoluer beaucoup
+(pour vous donner une idée de la taille : les moteurs sont placés dans les coins d'un carrée de 40cm de côté, et les hélices font ~25-30cm de longueur)
 
 
 ## d0rdure
