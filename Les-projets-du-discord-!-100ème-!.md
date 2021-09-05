@@ -99,10 +99,13 @@ il devrait avoir un bras, que je compte piloter avec des moteurs harmonique mais
 Moi j'ai commencé (y'a deux ans, ça avance trèèès lentement) à me fabriquer un basket arcade avec des cornières perforées et des plaques d'OSB :slight_smile:
 
 ![](https://cdn.discordapp.com/attachments/880474736428204042/884130696447270933/vu-ensemble-ballons.jpg)
+![](https://media.discordapp.net/attachments/880474736428204042/884130696447270933/vu-ensemble-ballons.jpg?width=507&height=676)
 ![](https://cdn.discordapp.com/attachments/884130700515741717/884130837451374642/assemblage-solidworks.jpg)
 ![](https://cdn.discordapp.com/attachments/884130700515741717/884130851590385704/assemblage-solidworks-cote.jpg)
-![](https://cdn.discordapp.com/attachments/884130700515741717/884131057639780362/haut.jpg)
-![](https://cdn.discordapp.com/attachments/884130700515741717/884131076635766844/haut-de-cote.jpg)
+
+![](https://media.discordapp.net/attachments/884130700515741717/884131057639780362/haut.jpg?width=901&height=676)
+![](https://media.discordapp.net/attachments/884130700515741717/884131076635766844/haut-de-cote.jpg?width=901&height=676)
+
 
 J'ai changé plusieurs fois de panier jusqu'à trouver celui là, en espérant que celui-ci ne se casse pas...
 C'est un panier de plus petite taille que les normaux, pareil pour les ballons de basket qui sont de taille 5 et non 7
@@ -111,20 +114,20 @@ en hauteur, elle fait 2 mètres, en profondeur 1,4 mètres
 c'est assez facile de mettre un panier honnêtement :eyes:
 Sur les côtés on a de la corde qui passe par les trous des cornières pour retenir les ballons, solution simple et efficace, les grillages de jardin ça coûte plus cher et c'est moins solide
 
-![](https://cdn.discordapp.com/attachments/884130700515741717/884132438941511780/vis-sans-fin.jpg)
-![](https://cdn.discordapp.com/attachments/884130700515741717/884132453218934875/moteur-vis-sans-fin.jpg)
+![](https://media.discordapp.net/attachments/884130700515741717/884132438941511780/vis-sans-fin.jpg?width=507&height=676)
+![](https://media.discordapp.net/attachments/884130700515741717/884132453218934875/moteur-vis-sans-fin.jpg?width=1335&height=675)
 
 Pour retenir les ballons, j'ai pas trop cherché, et j'ai même pas encore testé mon système, juste inspiré des imprimantes 3D, moteur pas à pas + vis sans fin, et une tige fileté en travers 
 Pas sûr que ce soit assez solide, mais je n'ai pas trouver d'autres solutions
 et si je trouve une autre solution, bah j'ai ce qu'il faut pour me fabriquer une cnc/imprimante 3d :smirk:
 
-![](https://cdn.discordapp.com/attachments/884130700515741717/884133196114063401/capteur-ir.jpg)
+![](https://media.discordapp.net/attachments/884130700515741717/884133196114063401/capteur-ir.jpg?width=901&height=676)
 
 Dans le panier, j'ai mis un capteur infrarouge, pareil j'ai pas encore testé, j'espère qu'il fonctionne bien
 Et dans les coins, on a des afficheurs (matrices led)
 Je n'ai pas encore fait l'électronique
 
-![](https://cdn.discordapp.com/attachments/884130700515741717/884133502231117834/vu-ensemble.jpg)
+![](https://media.discordapp.net/attachments/884130700515741717/884133502231117834/vu-ensemble.jpg?width=379&height=676)
 
 Le grillage qui s'occupe de retenir les ballons pour qu'ils ne reviennent pas trop vite ou dans la tête du joueur, je vais le remplacer avec de la corde aussi, et l'agrandir, et probablement descendre un peu le panier
 Maintenant il me faut un emplacement pour mettre un gros bouton rouge switch d'arcade pour commencer la partie
