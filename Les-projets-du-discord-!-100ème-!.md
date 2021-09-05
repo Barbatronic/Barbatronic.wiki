@@ -172,6 +172,8 @@ Il a eu le droit à plusieurs "version" de "cartes de vol" déjà et ça risque 
 ![](https://media.discordapp.net/attachments/880474736428204042/884147544853192734/IMG_20210717_155336.jpg?width=901&height=676)
 ![](https://cdn.discordapp.com/attachments/880474736428204042/884148482858967081/IMG_20210821_152952.jpg)
 
+[Vidéo de la plasma](https://www.youtube.com/watch?v=XulsNwg7jwk)
+
 ## Pierre0412
 
 ![](https://cdn.discordapp.com/attachments/880474736428204042/884147554063908904/1029.jpeg)
