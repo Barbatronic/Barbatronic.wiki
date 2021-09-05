@@ -9,8 +9,17 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 ### LIVE 100 - 05/09/2021
 
+**Lien du recap'**
 * [Webots - simulateur de robot](https://cyberbotics.com/#download)
+* [A Day Off Twitch](https://twitter.com/protopotes/status/1432991011945553921?s=20)
+Revue du robot :
+* [Poulie](https://fr.aliexpress.com/item/4000182401982.html?spm=a2g0s.9042311.0.0.2f146c37RBrqyZ)
+* [Drag Chain mini](https://fr.aliexpress.com/item/1005002243009385.html?spm=a2g0s.9042311.0.0.2f146c37RBrqyZ)
+* [Ecran TFT Couleur](https://fr.aliexpress.com/item/32985467436.html?spm=a2g0s.9042311.0.0.2f146c37RBrqyZ)
 
+**Liens de Live :**
+* [Discord](http://discord.gg/w7ydKkH)
+* [La 100eme](https://github.com/nadarbreicq/Barbatronic/wiki/Les-projets-du-discord-!-100ème-!)
 
 ***
 
