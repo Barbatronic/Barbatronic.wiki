@@ -94,6 +94,44 @@ et aussi un pti robot terrestre que je bidouille à mes heures perdues..
 la y a pas grand chose toute la partie électronique et software sont sur un bench et en cours de dev,  j utilise 2 teensy et un jetson nano
 il devrait avoir un bras, que je compte piloter avec des moteurs harmonique mais j'en suis pas la.. lol
 
+## ComFoxx
+
+Moi j'ai commencé (y'a deux ans, ça avance trèèès lentement) à me fabriquer un basket arcade avec des cornières perforées et des plaques d'OSB :slight_smile:
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/884130696447270933/vu-ensemble-ballons.jpg)
+![](https://cdn.discordapp.com/attachments/884130700515741717/884130837451374642/assemblage-solidworks.jpg)
+![](https://cdn.discordapp.com/attachments/884130700515741717/884130851590385704/assemblage-solidworks-cote.jpg)
+![](https://cdn.discordapp.com/attachments/884130700515741717/884131057639780362/haut.jpg)
+![](https://cdn.discordapp.com/attachments/884130700515741717/884131076635766844/haut-de-cote.jpg)
+
+J'ai changé plusieurs fois de panier jusqu'à trouver celui là, en espérant que celui-ci ne se casse pas...
+C'est un panier de plus petite taille que les normaux, pareil pour les ballons de basket qui sont de taille 5 et non 7
+Car ma structure fait 1 mètre de large, avec des ballons de basket normaux, ce n'était pas assez large pour mettre et le panier au milieu, et laisser tomber convenablement les ballons sur les côtés
+en hauteur, elle fait 2 mètres, en profondeur 1,4 mètres
+c'est assez facile de mettre un panier honnêtement :eyes:
+Sur les côtés on a de la corde qui passe par les trous des cornières pour retenir les ballons, solution simple et efficace, les grillages de jardin ça coûte plus cher et c'est moins solide
+
+![](https://cdn.discordapp.com/attachments/884130700515741717/884132438941511780/vis-sans-fin.jpg)
+![](https://cdn.discordapp.com/attachments/884130700515741717/884132453218934875/moteur-vis-sans-fin.jpg)
+
+Pour retenir les ballons, j'ai pas trop cherché, et j'ai même pas encore testé mon système, juste inspiré des imprimantes 3D, moteur pas à pas + vis sans fin, et une tige fileté en travers 
+Pas sûr que ce soit assez solide, mais je n'ai pas trouver d'autres solutions
+et si je trouve une autre solution, bah j'ai ce qu'il faut pour me fabriquer une cnc/imprimante 3d :smirk:
+
+![](https://cdn.discordapp.com/attachments/884130700515741717/884133196114063401/capteur-ir.jpg)
+
+Dans le panier, j'ai mis un capteur infrarouge, pareil j'ai pas encore testé, j'espère qu'il fonctionne bien
+Et dans les coins, on a des afficheurs (matrices led)
+Je n'ai pas encore fait l'électronique
+
+![](https://cdn.discordapp.com/attachments/884130700515741717/884133502231117834/vu-ensemble.jpg)
+
+Le grillage qui s'occupe de retenir les ballons pour qu'ils ne reviennent pas trop vite ou dans la tête du joueur, je vais le remplacer avec de la corde aussi, et l'agrandir, et probablement descendre un peu le panier
+Maintenant il me faut un emplacement pour mettre un gros bouton rouge switch d'arcade pour commencer la partie
+Et une fois fini j'ai déjà plein d'idées d'amélioration, mais vu à la vitesse que ça va comme projet...
+Comme faire bouger le panier de gauche à droite, comme les vrais
+Et mettre une rallonge en hauteur : quelqu'un de très maladroit peut lancer le ballon derrière le basket arcade :eyes:
+
 ## d0rdure
 
 Salut les amis je partage les premières images de mon robot radio piloté. J’ai utilisé les  moteurs de perceuse Leroy Merlin comme conseillé par Barda 2 petits ESC 60A, un mixer avec gyro et un récepteur radio 4ch frsky pour utiliser la radio commande de mes drones. Les essais du premier proton sont plutôt agréables, manque un peu de pêche mais je conduis plutôt bien. 
