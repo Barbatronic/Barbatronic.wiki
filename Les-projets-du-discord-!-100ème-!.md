@@ -163,6 +163,19 @@ Vu que c'est ici que l'on présente ses projets , voici pratiquement mes deux pl
 Il a eu le droit à plusieurs "version" de "cartes de vol" déjà et ça risque encore d'évoluer beaucoup
 (pour vous donner une idée de la taille : les moteurs sont placés dans les coins d'un carrée de 40cm de côté, et les hélices font ~25-30cm de longueur)
 
+- Un robot roulant d'extérieur (pouvant servir à de l'exploration ou pour transporter une boombox) : Projet en cours actuellement, en attente de trouver la machine pour plier
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/884146798560702514/BR.PNG)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884147069412069406/IMG_20210821_161721.jpg)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884147246076157952/IMG_20210811_151910.jpg)
+![](https://media.discordapp.net/attachments/880474736428204042/884147407942733884/IMG_20210802_155252.jpg?width=507&height=676)
+![](https://media.discordapp.net/attachments/880474736428204042/884147544853192734/IMG_20210717_155336.jpg?width=901&height=676)
+![](https://cdn.discordapp.com/attachments/880474736428204042/884148482858967081/IMG_20210821_152952.jpg)
+
+## Pierre0412
+
+![](https://cdn.discordapp.com/attachments/880474736428204042/884147554063908904/1029.jpeg)
+
 
 ## d0rdure
 
