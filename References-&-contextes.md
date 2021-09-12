@@ -16,7 +16,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 * [XPeng Robotic Unicorn](https://www.youtube.com/watch?v=XpM_zX0Fe7U)
 * [Robin Reiter](https://robins-tools.com) [twitter](https://twitter.com/robin7331)
 * [Carl Bugeja](https://twitter.com/BugejaCarl)[Youtube](https://t.co/ZTmUX3NLnH?amp=1)
-* [Rentrée de la robotique 2021](https://www.coupederobotique.fr/wp-content/uploads/TeasingReglementCDR22.pdf)
+* Rentrée de la robotique le 18 Septembre à l'ECE TECH : [Règlement 2022](https://www.coupederobotique.fr/wp-content/uploads/TeasingReglementCDR22.pdf) - [Live](https://www.youtube.com/user/PlaneteSciences/live)
 
 
 
