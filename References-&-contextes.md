@@ -73,6 +73,9 @@ La 100eme approche ! N'hésitez pas à passer sur le [Discord](http://discord.gg
 * [KiCAD](https://www.kicad.org)
 
 ***
+## SAISON 2 - 2020-21
+***
+
 ### LIVE 97 - 23/07/2021
 
 On commence la V3 de la carte électronique de nos robots pour la coupe de France de robotique.
