@@ -6,6 +6,13 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 102 - 18/09/2021
+
+Découverte et présentation du règlement de la coupe de France de robotique 2022.
+
+* [Thématique et règlement de la coupe de France de robotique 2022](https://www.coupederobotique.fr/edition-2022/le-concours/thematique/)
+
+***
 ### LIVE 101 - 12/09/2021
 
 **Lien du recap'**
