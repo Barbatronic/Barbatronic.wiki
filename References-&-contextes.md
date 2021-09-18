@@ -11,6 +11,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 Découverte et présentation du règlement de la coupe de France de robotique 2022.
 
 * [Thématique et règlement de la coupe de France de robotique 2022](https://www.coupederobotique.fr/edition-2022/le-concours/thematique/)
+* [LIDA aliexpress](https://fr.aliexpress.com/item/4001253880158.html)
 
 ***
 ### LIVE 101 - 12/09/2021
