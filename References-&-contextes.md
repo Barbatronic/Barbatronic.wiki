@@ -19,13 +19,11 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 * [StarWars Visions](https://starwars.fandom.com/fr/wiki/Star_Wars:_Visions?file=SWVisions_PosterOfficielFR.jpg)
 * [CowBoy Bebop ive en Novembre](https://twitter.com/bebopnetflix/status/1441829604436557830?s=20)
 
-**Liens de Live :**
+**Liens de Live**
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [KiCAD](https://www.kicad.org)
-
-**Lien du live**
 
 ***
 ### LIVE 102 - 18/09/2021
