@@ -6,6 +6,28 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 103 - 26/09/2021
+
+**Lien du recap'**
+
+* [Fabrication des éléments de jeux 2022](https://sites.google.com/view/leskaribous/la-coupe-de-robotique/edition-2022/fabrication-des-echantillons)
+* [Coupe d'ile de France à l'electrolab](https://www.twitch.tv/electrolabhackerspace)
+* [Nouvelle version de FreeCAD by RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Les Makerbeam sont arrivés](https://www.makerbeam.com)
+* [Des Cartes de métro sur des PCB](https://chaijiaxun.com/pcb-metro-map-build-log/)
+* [Essais du LiDar en cours](https://fr.aliexpress.com/item/4001253880158.html)
+* [StarWars Visions](https://starwars.fandom.com/fr/wiki/Star_Wars:_Visions?file=SWVisions_PosterOfficielFR.jpg)
+* [CowBoy Bebop ive en Novembre](https://twitter.com/bebopnetflix/status/1441829604436557830?s=20)
+
+**Liens de Live :**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+**Lien du live**
+
+***
 ### LIVE 102 - 18/09/2021
 
 Découverte et présentation du règlement de la coupe de France de robotique 2022.
@@ -26,8 +48,6 @@ Découverte et présentation du règlement de la coupe de France de robotique 20
 * [Robin Reiter](https://robins-tools.com) - [twitter](https://twitter.com/robin7331)
 * [Carl Bugeja](https://twitter.com/BugejaCarl) - [Youtube](https://t.co/ZTmUX3NLnH?amp=1)
 * Rentrée de la robotique le 18 Septembre à l'ECE TECH : [Règlement 2022](https://www.coupederobotique.fr/wp-content/uploads/TeasingReglementCDR22.pdf) - [Live](https://www.youtube.com/user/PlaneteSciences/live)
-
-
 
 **Liens de Live :**
 * [Les Karibous](http://leskaribous.fr)
