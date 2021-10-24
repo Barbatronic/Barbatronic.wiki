@@ -6,6 +6,17 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 107 - 24/10/2021
+
+Go sur KiCAD et FreeCAD pour avancer sur le robot de la coupe de France de robotique
+
+**Liens de Live**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+***
 ### LIVE 106 - 17/10/2021
 
 Ce soir on continue de bricoler sur le robot de la coupe et on s'interesse plus en détails aux actionneurs.
