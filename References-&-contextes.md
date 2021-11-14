@@ -5,6 +5,29 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic) | [Discord](http://discord.gg/w7ydKkH)
 ***
 ## SAISON 3 - 2021-22
+
+***
+### LIVE 109 - 14/11/2021
+
+Ce soir, on modélise et on fabrique le reste du prototype de bras pour le robot de la coupe.
+
+**Liens de Live**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+***
+### LIVE 108 - 24/10/2021
+
+Live en deux parties : Test d'un écran SSD1309 puis modélisation pour le robot de la coupe.
+
+**Liens de Live**
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
 ***
 ### LIVE 107 - 24/10/2021
 
