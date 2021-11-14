@@ -11,6 +11,9 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 Ce soir, on modélise et on fabrique le reste du prototype de bras pour le robot de la coupe.
 
+**Liens de l'intro**
+* [Teleplot par AlexNesNes](https://github.com/nesnes/teleplot-vscode)
+
 **Liens de Live**
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
