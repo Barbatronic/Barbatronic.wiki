@@ -7,6 +7,20 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ## SAISON 3 - 2021-22
 
 ***
+### LIVE 110 - 21/11/2021
+
+Ce soir, on bosse sur l'IHM du robot de la coupe ! 
+
+**Liens de Live**
+* [Switch SK12D10](https://fr.aliexpress.com/item/4001202080623.html)
+* [Ecran SSD1309](https://fr.aliexpress.com/item/1005003097088323.html)
+* [DFPlayer Mini](https://fr.aliexpress.com/item/1005003142305591.html)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+***
 ### LIVE 109 - 14/11/2021
 
 Ce soir, on modélise et on fabrique le reste du prototype de bras pour le robot de la coupe.
