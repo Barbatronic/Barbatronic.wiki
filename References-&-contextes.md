@@ -7,6 +7,24 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ## SAISON 3 - 2021-22
 
 ***
+### LIVE 111 - 28/11/2021
+
+Une première partie sur la dernière vidéo et une seconde partie (si on la temps) sur la CAO du robot de la coupe.
+
+**Partie 1 :**
+
+* [Vidéo - PCB souple à la découpeuse vinyle](https://www.youtube.com/watch?v=GuyE88zjXyU&lc=Ugz_sOCo4i3JFmhaeQV4AaABAg)
+* [Silhouette CAMEO 3](https://www.silhouetteamerica.com)
+* [Silhouette Studio](https://www.silhouetteamerica.com/software)
+
+**Partie 2 :**
+
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+***
 ### LIVE 110 - 21/11/2021
 
 Ce soir, on bosse sur l'IHM du robot de la coupe ! 
