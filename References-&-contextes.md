@@ -5,6 +5,16 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 [Youtube](https://www.youtube.com/barbatroniclive) | [Twitch](https://www.twitch.tv/barbatroniclive) | [Twitter](https://twitter.com/barbatronic) | [Discord](http://discord.gg/w7ydKkH)
 ***
 ## SAISON 3 - 2021-22
+***
+### LIVE 112 - 05/12/2021
+
+On reprend enfin le travail sur le robot de combat V3 ! 
+
+* [Perceuse Leroy merlin](https://www.leroymerlin.fr/v3/p/produits/perceuse-sans-fil-12-v-1-2-ah-1-batterie-e1500504375)
+* [Outil de dimensionnement moteur](https://www.robotshop.com/community/blog/show/dimensionnement-dun-moteur-dentranement)
+* [Pneus silicone](https://fr.aliexpress.com/item/4001116863252.html?spm=a2g0s.9042311.0.0.5a866c37L1xV6U)
+* [ESC WP1040](https://fr.aliexpress.com/item/32830742808.html)
+* [Fly Sky FSI6 - Version Black with IA10B](https://fr.aliexpress.com/item/32888627319.html)
 
 ***
 ### LIVE 111 - 28/11/2021
