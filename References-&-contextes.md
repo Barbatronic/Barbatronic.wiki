@@ -6,6 +6,20 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 114 - 19/12/2021
+
+Ce soir on intègre au minimum l'écran dans le robot de la coupe de France de robotique. 
+
+* [Switch SK12D10](https://fr.aliexpress.com/item/4001202080623.html)
+* [Ecran SSD1309](https://fr.aliexpress.com/item/1005003097088323.html)
+* [DFPlayer Mini](https://fr.aliexpress.com/item/1005003142305591.html)
+* [DraftPlast](https://www.emotion-tech.com/categorie/351-pla-1-75mm)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [KiCAD](https://www.kicad.org)
+
+***
 ### LIVE 113 - 12/12/2021
 
 Live spécial insert !!!!
