@@ -10,6 +10,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 On va tenter de cleaner l'assemblage du robot de la coupe de France de robotique, et le faire sur assembly3 de RealThunder (FreeCAD)... Et on va bien se marrer, ou pas :D 
 
+* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2022-Hardware)
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
 * [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
