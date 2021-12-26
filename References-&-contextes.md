@@ -6,6 +6,14 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 115 - 26/12/2021
+
+On va tenter de cleaner l'assemblage du robot de la coupe de France de robotique, et le faire sur assembly3 de RealThunder (FreeCAD)... Et on va bien se marrer, ou pas :D 
+
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
 ### LIVE 114 - 19/12/2021
 
 Ce soir on intègre au minimum l'écran dans le robot de la coupe de France de robotique. 
