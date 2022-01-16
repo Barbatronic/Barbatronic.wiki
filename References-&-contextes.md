@@ -10,11 +10,11 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 Plein de news et des robots :) On bosse sur le robot de la coupe (encore...)
 
-** Liens du recap'**
+**Liens du recap'**
 * [Nouvelle version de freeCAD par RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
 * [Nouveau partenaire - Filimprimante3D](https://www.filimprimante3d.fr)
 
-** Liens du live **
+**Liens du live**
 * [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2022-Hardware)
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
