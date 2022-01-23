@@ -6,6 +6,17 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 119 - 23/01/2022
+
+On commence l'assemblage du second robot.
+
+* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2022-Hardware)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+* [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
+
+***
 ### LIVE 118 - 16/01/2022
 
 Plein de news et des robots :) On bosse sur le robot de la coupe (encore...)
