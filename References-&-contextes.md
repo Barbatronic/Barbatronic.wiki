@@ -6,6 +6,20 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 126 - 11/04/2022
+
+Annonce, retour sur la Makerfight et robot de la coupe de France de robotique !
+
+* [Nouveau partenaire - Universal Robot](https://www.universal-robots.com/fr/)
+* [Dernière vidéo FreeCAD](https://youtu.be/YkCSKWTA35U)
+* [Makerfight](https://www.makerfight.fr)
+* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2022-Hardware)
+* [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
 ### LIVE 124 - 06/03/2022
 
 Assemblage du robot de la coupe de France de robotique
