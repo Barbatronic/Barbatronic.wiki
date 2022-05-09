@@ -12,7 +12,7 @@ Live spécial avec UR - Universal robots ! On va parler cobotique et on va teste
 
 * [Universal Robots](https://www.universal-robots.com/fr/)
 * [UR Academy](https://academy.universal-robots.com)
-* [UR education](https://www.universal-robots.com/fr/kit-formation-robotique-collaborative/)
+* [UR Education](https://www.universal-robots.com/fr/kit-formation-robotique-collaborative/)
 * [UR Assistance](https://www.universal-robots.com/support/)
 
 
