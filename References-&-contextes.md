@@ -6,6 +6,18 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 130 - 15/05/2022
+
+Vite vite ! Il faut finir le robot de la coupe de France de robotique !!! Ce soir on code des strategies !
+
+* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2022-Hardware)
+* [Repo Karibous 2022 - Software](https://github.com/LesKaribous/Twinsystem)
+* [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
 ### LIVE HS - 09/05/2022
 
 Live spécial avec UR - Universal robots ! On va parler cobotique et on va tester un robot dans l'atelier !! 
