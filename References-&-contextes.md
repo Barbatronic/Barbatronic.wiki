@@ -10,7 +10,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 
 On clean les fichiers pour le robot de 2023 !
 
-* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2023-Hardware)
+* [Repo Karibous 2023 - Hardware](https://github.com/LesKaribous/Karibous-2023-Hardware)
 * [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
 * [Les Karibous](http://leskaribous.fr)
 * [Coupe de France de robotique](https://coupederobotique.fr)
