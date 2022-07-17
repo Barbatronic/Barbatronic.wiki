@@ -6,6 +6,29 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
+### LIVE 137 - 17/05/2022
+
+On clean les fichiers pour le robot de 2023 !
+
+* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2023-Hardware)
+* [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
+### LIVE 136 - 10/07/2022
+
+Live sur le mât de balise du robot de la coupe de France de robotique 2023.
+
+* [Repo Karibous 2022 - Hardware](https://github.com/LesKaribous/Karibous-2022-Hardware)
+* [Repo Karibous 2022 - Software](https://github.com/LesKaribous/Twinsystem)
+* [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
 ### LIVE 135 - 03/07/2022
 
 Live en duo avec Stephane Laborde de Technistub pour parler du future de la Makerfight.
