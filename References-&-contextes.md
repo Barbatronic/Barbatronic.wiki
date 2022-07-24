@@ -6,7 +6,19 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
-### LIVE 137 - 17/05/2022
+### LIVE 137 - 24/07/2022
+
+Nouveau sponsor : on accueille [Aisler](https://aisler.net) dans notre aventure qui nous permet de faire nos PCBs pour la coupe de robotique de cette année !! Merci à eux ! Et on continue les PCB de la coupe sur KiCAD ce soir ;)
+
+* [Aisler - Fournisseur de PCB](https://aisler.net)
+* [Repo Karibous 2023 - Hardware](https://github.com/LesKaribous/Karibous-2023-Hardware)
+* [Whishlist de produits](https://www.amazon.fr/hz/wishlist/ls/3D93KED4K9UQG?ref_=wl_share)
+* [Les Karibous](http://leskaribous.fr)
+* [Coupe de France de robotique](https://coupederobotique.fr)
+* [FreeCAD version RealThunder](https://github.com/realthunder/FreeCAD_assembly3/releases)
+
+***
+### LIVE 137 - 17/07/2022
 
 On clean les fichiers pour le robot de 2023 !
 
