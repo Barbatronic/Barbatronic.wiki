@@ -6,7 +6,7 @@ Pendant les streams sur Twitch vous pouvez accéder à cette page avec la comman
 ***
 ## SAISON 3 - 2021-22
 ***
-### LIVE 137 - 24/07/2022
+### LIVE 138 - 24/07/2022
 
 Nouveau sponsor : on accueille [Aisler](https://aisler.net) dans notre aventure qui nous permet de faire nos PCBs pour la coupe de robotique de cette année !! Merci à eux ! Et on continue les PCB de la coupe sur KiCAD ce soir ;)
 
